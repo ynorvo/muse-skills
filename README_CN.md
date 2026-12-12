@@ -11,6 +11,10 @@
 
 ## 怎么安装
 
+**最快的方式**：把这个仓库的链接直接发给你的 Muse，说清你要哪个技能——比如「从 https://github.com/ynorvo/muse-skills 安装 microsoft-rewards-daily-tasks 技能」。Muse 会自己抓取文件并保存为自定义技能。
+
+也可以手动装：
+
 1. 下载你要的技能文件夹（`SKILL.md`，有 `skill.yaml` 的一并下载）。
 2. 把文件发给你的 Muse，让它保存为自定义技能；或者自己放进 `~/workspace/custom-skills/<技能名>/` 目录。
 3. 在对话里让 Muse 按技能跑一遍即可。技能里写明了哪些步骤必须你本人完成（比如首次登录、手机 App 批准），Muse 不会替你输密码。

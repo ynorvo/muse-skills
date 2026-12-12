@@ -13,6 +13,10 @@ A collection of Muse skills shared by 虎大王爱Python. Each skill is a self-c
 
 ## Install
 
+**Fastest way:** send this repository's link to your Muse and say which skill you want — for example, "Install the microsoft-rewards-daily-tasks skill from https://github.com/ynorvo/muse-skills". Muse fetches the files and saves them as a custom skill for you.
+
+Or do it manually:
+
 1. Download the skill folder you want (`SKILL.md`, plus `skill.yaml` if present).
 2. Send the files to your Muse and ask it to save them as a custom skill, or place them yourself under `~/workspace/custom-skills/<skill-name>/`.
 3. Ask Muse in chat to run the skill. Each skill spells out which steps you must do yourself (first sign-in, mobile-app approvals); Muse never enters your password.
