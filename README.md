@@ -1,0 +1,25 @@
+# muse-skills
+
+虎大王爱Python 的 Muse 技能（skills）合集。每个技能都是自包含的文件夹，拿走就能用，不用等任何目录站收录。
+
+## 技能列表
+
+| 技能 | 类别 | 说明 |
+| --- | --- | --- |
+| [microsoft-rewards-daily-tasks](microsoft-rewards-daily-tasks/) | 羊毛党 / 自动化 | 让 Muse 每天自动完成 Microsoft Rewards 全部网页任务：Daily Set、Explore on Bing、月度 punch card、Keep earning 测验、待领取积分，最后用搜索框逐个输入的方式把 Bing 搜索分搜满，并发一份日报。含完整的踩坑经验（搜索顺序、上限以 Points breakdown 实读为准、搜索节奏不能赶）和红线（不兑换、不抽奖、不做 Refer）。 |
+| [microsoft-rewards-total-prize-drop](microsoft-rewards-total-prize-drop/) | 羊毛党 / 抽奖 | Microsoft Rewards「Total Prize Drop」百万美元抽奖的玩法说明与每日参与流程：免费入口、636 分封顶的积分兑换口径、开奖与合规注意事项。含国区说明：中国大陆只有每日即时赢（Prize Giveaway），不在大奖抽奖名单内。 |
+
+## 怎么安装
+
+1. 下载你要的技能文件夹（`SKILL.md`，有 `skill.yaml` 的一并下载）。
+2. 把文件发给你的 Muse，让它保存为自定义技能；或者自己放进 `~/workspace/custom-skills/<技能名>/` 目录。
+3. 在对话里让 Muse 按技能跑一遍即可。技能里写明了哪些步骤必须你本人完成（比如首次登录、手机 App 批准），Muse 不会替你输密码。
+
+## 说明
+
+- 技能里的 Credit 段是作者署名与可选的邀请信息，不影响任何功能，用不用完全自愿。
+- Microsoft Rewards 的自动化操作存在账号风控风险，技能里如实写明，使用前请自己权衡。
+
+---
+
+Skills for Muse (Meta's personal AI agent), shared by 虎大王爱Python. Each folder is a self-contained skill: download it, hand the files to your Muse, and it can run the workflow for you.
