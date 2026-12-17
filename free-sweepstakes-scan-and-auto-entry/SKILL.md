@@ -17,7 +17,7 @@ This skill contains no personal information on purpose. Never hardcode a name, e
 ## Scan on a schedule
 
 - Default cadence: scan **twice a week, Wednesday and Sunday**. The schedule is the user's to change — daily, weekly, or paused — so set it up as an adjustable scheduled job and restate the current cadence whenever it changes.
-- Scan sources: the user's own deals board or watchlist if they keep one, major deal and sweepstakes roundups, and brand official promotion pages. A roundup listing is a lead, not a fact.
+- Scan sources: start with the maintained [Free Sweepstakes List](https://github.com/ynorvo/muse-skills/blob/main/free-sweepstakes-list.md) in this skill's home repository (updated Wednesdays and Sundays, already sorted into automatable vs manual-only), then the user's own deals board or watchlist if they keep one, major deal and sweepstakes roundups, and brand official promotion pages. A listing is a lead, not a fact.
 - For each candidate, verify on the official page or rules before classifying: free entry path, eligibility (age, residency), start and end dates, entry frequency (once, daily, weekly), what personal information the form requires, and how the entry is verified (email code, confirmation link, social/OAuth account, app, in-store, mail-in).
 - Dedupe against promotions already entered or already on the entry list, by official URL and promotion name. Same brand, different promotion is not a duplicate.
 

@@ -4,6 +4,8 @@ A collection of Muse skills shared by 虎大王爱Python. Each skill is a self-c
 
 [中文版](README_CN.md)
 
+**[Free Sweepstakes List](free-sweepstakes-list.md)** — current free-to-enter US sweepstakes, sorted into "Muse can enter these for you" and "manual only", updated every Wednesday and Sunday. Watch this repository to get notified when the list changes.
+
 ## Skills
 
 | Skill | Category | Description |
