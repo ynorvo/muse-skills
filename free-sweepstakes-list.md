@@ -4,7 +4,7 @@ A running list of free-to-enter sweepstakes and instant-win games in the US, upd
 
 Want your Muse to enter these for you automatically? Install the [Free Sweepstakes Scan and Auto-Entry](free-sweepstakes-scan-and-auto-entry/) skill from this repo — it scans for new promotions, sorts them into automatable vs manual-only, and keeps scheduled entry jobs running.
 
-Last updated: 2026-12-17. Always check the official rules for eligibility, entry limits, and exact end times before entering. Only free entry paths are listed; anything requiring a purchase or a fee is excluded.
+Last updated: 2026-12-18. Always check the official rules for eligibility, entry limits, and exact end times before entering. Only free entry paths are listed; anything requiring a purchase or a fee is excluded.
 
 Column notes: **Account required** = you must be logged into an account to enter. **New account** = entry requires registering a new account for this promotion ("If none" means only if you don't already have that brand's free account).
 
@@ -27,17 +27,24 @@ Column notes: **Account required** = you must be logged into an account to enter
 | [My Place Hotels 12 Days](https://www.myplacehotels.com/12-days-of-stay-rewarded-reveals) | Free stays and prizes | 2026-12-21 | Daily entry as Stay Rewarded member, or by mail | Yes | If none | — |
 | [Slickdeals 12 Days of Giveaways](https://slickdeals.net/giveaway/daily-draw/2026-12-15/) | Daily prizes, $3,000 finale | 2026-12-24 | Log in, enter each daily draw | Yes | If none | — |
 | [Michaels Countdown to Craftsmas](https://www.michaels.com/) | $100 gift cards, $10,000 cash | 2026-12-24 | Ask a store associate for a free calendar, open the Black Friday door | No | No | [Rules](https://www.michaels.com/lp/holiday-challenge-terms-conditions) |
-| [Smoothie King Healthy Habits](https://games.partech.com/direct/healthy-habit-holiday-amoe-step-1) | $25,000 cash | 2026-12-26 | Free entry: online form, then mail a postcard (postmark by 12/28); or scan rewards code with purchase | Yes | If none | [Rules](https://www.smoothieking.com/landing-pages/healthy-habits-giveaway-game-rules/) |
-| [Lay's Happy Holi-Lays](https://happyholi-lays.com) | Le Creuset cookware, chip bowls, sweaters | 2026-12-27 | Register, request a free code by email, enter code to play daily (or scan a qualifying bag) | Yes | Yes | [Rules](https://www.happyholi-lays.com/rules/) |
 | [Habit Burger Free Habit for a Year](https://www.habitburger.com/) | $20/week for 52 weeks, 60 winners | 2026-12-29 | Redeem each week's MyHabit offer, or mail a free entry weekly | Yes | If none | [Rules](http://habitburger.com/holiday-sweepstakes-terms) |
 | [Starbucks Uncap, Scan & Win](https://uncapstars.starbucks.com) | A year of Starbucks | 2026-12-31 | Log in, play once daily | Yes | If none | — |
 | [Circle K 31 Days](https://www.circlek.com/contests-and-games) | $25,000 grand prize, instant prizes | 2026-12-31 | Daily scratch in the Circle K app, or daily online form for grand-prize entry only | Yes (app) | If none | — |
 | [Burger King Snoopy's Holiday Hangout](https://www.bk.com/campaigns/holidayhangout) | Free food and Crowns | 2026-12-31 | Log in to Royal Perks in app/site, play daily | Yes | If none | — |
-| [Intuit QuickBooks Free for All](https://www.qbfreeforall.com/) | Trip for two or $1,000 cash | 2026-12-31 | Enter email, then open a new QuickBooks Free account with the same email | Yes | Yes | — |
-| [American Eagle Wrapped in Wins](https://www.wrappedinwinssweeps.com/) | $25–$100 gift cards, $20,000 cash | 2026-12-31 | Register, play instant-win daily; cash drawing via mail-in, card purchase, or mobile wallet (max 15) | Yes | Yes | [Rules](https://synchrony.promo.eprize.com/wrappedinwinssweeps/public/fulfillment/rules.pdf) |
 | [Coca-Cola Holiday Sweepstakes](https://www.coca-cola.com/us/en/offerings/holiday-sweeps) | Alaska trip for two, instant prizes | 2027-01-03 | Log in, spin the wheel daily | Yes | If none | [Rules](https://www.coca-cola.com/us/en/legal/coca-cola-holiday-sweepstakes) |
 | [ECS Tuning & Turner Motorsport Holiday](https://spintowin.ecstuning.com/) | $10,000 store credit or $5,000 cash | 2027-01-04 | Register and play daily on both sites | Yes | Yes | [Rules](https://spintowin.ecstuning.com/rules/) |
 | [Taco Bell Nacho Fries for Life](https://www.tacobell.com/newsroom/taco-bell-makes-nacho-fries-permanent) | $4,700 gift cards, 5 winners | 2027-01-06 | Opt in in the app and buy Nacho Fries, or mail a free entry | Yes | If none | — |
+
+## Enter with eyes open (trade-offs — your call)
+
+These are free to enter, but each asks something extra of you. Read the trade-off and decide for yourself.
+
+| Promotion | Prize | Ends | How to enter | Account required | New account | Rules |
+| --- | --- | --- | --- | --- | --- | --- |
+| [Smoothie King Healthy Habits](https://games.partech.com/direct/healthy-habit-holiday-amoe-step-1) | $25,000 cash | 2026-12-26 | Free entry requires mailing a postcard (postmark by 12/28); most instant prizes are $2 rewards. Free entry: online form, then mail a postcard (postmark by 12/28); or scan rewards code with purchase | Yes | If none | [Rules](https://www.smoothieking.com/landing-pages/healthy-habits-giveaway-game-rules/) |
+| [Lay's Happy Holi-Lays](https://happyholi-lays.com) | Le Creuset cookware, chip bowls, sweaters | 2026-12-27 | Rules explicitly void AI/script/bot entries — play manually only. Register, request a free code by email, enter code to play daily (or scan a qualifying bag) | Yes | Yes | [Rules](https://www.happyholi-lays.com/rules/) |
+| [Intuit QuickBooks Free for All](https://www.qbfreeforall.com/) | Trip for two or $1,000 cash | 2026-12-31 | Must open a new QuickBooks Free account; anyone with an account before 2026-12-01 cannot win. Enter email, then open a new QuickBooks Free account with the same email | Yes | Yes | — |
+| [American Eagle Wrapped in Wins](https://www.wrappedinwinssweeps.com/) | $25–$100 gift cards, $20,000 cash | 2026-12-31 | Instant-win play does not enter the $20,000 cash drawing — that needs mail-in, card purchase, or mobile wallet. Register, play instant-win daily; cash drawing via mail-in, card purchase, or mobile wallet (max 15) | Yes | Yes | [Rules](https://synchrony.promo.eprize.com/wrappedinwinssweeps/public/fulfillment/rules.pdf) |
 
 ## One-time entries (enter once, then wait for the draw)
 
