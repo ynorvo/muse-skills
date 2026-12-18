@@ -25,7 +25,7 @@ Column notes: **Where** = where you actually play/enter (Web, App, In-store, Mai
 | [Newegg Holiday Gift Arcade](https://www.newegg.com/d/gift-idea) | $5–$100 promo gift cards | 2026-12-19 | Web | Log in, play daily in the arcade | Yes | If none | — |
 | [Starbucks for Life](https://www.starbucksforlife.com/hub) | 30 years of Starbucks | 2026-12-21 | Web | Log in, claim daily free play | Yes | If none | — |
 | [My Place Hotels 12 Days](https://www.myplacehotels.com/12-days-of-stay-rewarded-reveals) | Free stays and prizes | 2026-12-21 | Web | Daily entry as Stay Rewarded member, or by mail | Yes | If none | — |
-| [Slickdeals 12 Days of Giveaways](https://slickdeals.net/giveaway/daily-draw/2026-12-15/) | Daily prizes, $3,000 finale | 2026-12-24 | App / Web | Log in, enter each daily draw | Yes | If none | — |
+| [Slickdeals 12 Days of Giveaways](https://slickdeals.net/giveaway/) | Daily prizes, $3,000 finale | 2026-12-24 | App / Web | Log in, enter each daily draw; entering in the app doubles your entries | Yes | If none | — |
 | [Michaels Countdown to Craftsmas](https://www.michaels.com/) | $100 gift cards, $10,000 cash | 2026-12-24 | In-store | Ask a store associate for a free calendar, open the Black Friday door | No | No | [Rules](https://www.michaels.com/lp/holiday-challenge-terms-conditions) |
 | [Habit Burger Free Habit for a Year](https://www.habitburger.com/) | $20/week for 52 weeks, 60 winners | 2026-12-29 | App | Redeem each week's MyHabit offer, or mail a free entry weekly | Yes | If none | [Rules](http://habitburger.com/holiday-sweepstakes-terms) |
 | [Starbucks Uncap, Scan & Win](https://uncapstars.starbucks.com) | A year of Starbucks | 2026-12-31 | Web | Log in, play once daily | Yes | If none | — |
