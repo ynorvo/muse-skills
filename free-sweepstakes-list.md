@@ -33,7 +33,7 @@ Column notes: **Account required** = you must be logged into an account to enter
 | [Burger King Snoopy's Holiday Hangout](https://www.bk.com/campaigns/holidayhangout) | Free food and Crowns | 2026-12-31 | Log in to Royal Perks in app/site, play daily | Yes | If none | — |
 | [Coca-Cola Holiday Sweepstakes](https://www.coca-cola.com/us/en/offerings/holiday-sweeps) | Alaska trip for two, instant prizes | 2027-01-03 | Log in, spin the wheel daily | Yes | If none | [Rules](https://www.coca-cola.com/us/en/legal/coca-cola-holiday-sweepstakes) |
 | [ECS Tuning & Turner Motorsport Holiday](https://spintowin.ecstuning.com/) | $10,000 store credit or $5,000 cash | 2027-01-04 | Register and play daily on both sites | Yes | Yes | [Rules](https://spintowin.ecstuning.com/rules/) |
-| [Taco Bell Nacho Fries for Life](https://www.tacobell.com/newsroom/taco-bell-makes-nacho-fries-permanent) | $4,700 gift cards, 5 winners | 2027-01-06 | Opt in in the app and buy Nacho Fries, or mail a free entry | Yes | If none | — |
+| [Taco Bell Nacho Fries for Life](https://www.tacobell.com/) | $4,700 gift cards, 5 winners | 2027-01-06 | No web entry page: register for the sweepstakes in the Taco Bell app first (required), then buy qualifying Nacho Fries in the app (max 5 entries/day) or mail a free entry (postmark by 1/6, received by 1/14; address in rules) | Yes | If none | [Rules](https://www.tacobell.com/legal/nacho-fries-for-life) |
 
 ## Enter with eyes open (trade-offs — your call)
 
