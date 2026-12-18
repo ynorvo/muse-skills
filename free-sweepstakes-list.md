@@ -6,53 +6,53 @@ Want your Muse to enter these for you automatically? Install the [Free Sweepstak
 
 Last updated: 2026-12-18. Always check the official rules for eligibility, entry limits, and exact end times before entering. Only free entry paths are listed; anything requiring a purchase or a fee is excluded.
 
-Column notes: **Account required** = you must be logged into an account to enter. **New account** = entry requires registering a new account for this promotion ("If none" means only if you don't already have that brand's free account).
+Column notes: **Where** = where you actually play/enter (Web, App, In-store, Mail, Email). **Account required** = you must be logged into an account to enter. **New account** = entry requires registering a new account for this promotion ("If none" means only if you don't already have that brand's free account).
 
 ## Muse can enter these for you (web form, no account needed)
 
-| Promotion | Prize | Ends | How to enter | Account required | New account | Rules |
-| --- | --- | --- | --- | --- | --- | --- |
-| [Boost Mobile 12 Days of Giveaways](https://boost12daysofgiveaways.com/) | $1,000 Visa gift card, Samsung devices | 2026-12-20 | Daily web form | No | No | — |
-| [REP Fitness 12 Days of Liftmas](https://repfitness.com/pages/12-days-of-liftmas) | Daily gear prizes, $3,500 gift card grand prize | 2026-12-23 | Daily, email only, each prize separately | No | No | — |
-| [Game Show Network 25 Days of Christmas](https://www.gameshownetwork.com/25daysofchristmas) | $25–$100 gift cards | 2026-12-25 | Daily wheel spin after form | No | No | [Rules](https://www.gameshownetwork.com/25-days-of-christmas-official-rules) |
-| [Kinder Bueno Yes Bueno](https://www.kinder.com/us/en/xp/game-day-sweeps/) | $50,000 cash | 2027-02-28 | Daily instant-win form | No | No | — |
-| [Nutella Playbook](https://www.nutella.com/us/en/xp/playbook/) | Trip for four to Europe | 2027-03-31 | Daily instant-win form | No | No | — |
+| Promotion | Prize | Ends | Where | How to enter | Account required | New account | Rules |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Boost Mobile 12 Days of Giveaways](https://boost12daysofgiveaways.com/) | $1,000 Visa gift card, Samsung devices | 2026-12-20 | Web | Daily web form | No | No | — |
+| [REP Fitness 12 Days of Liftmas](https://repfitness.com/pages/12-days-of-liftmas) | Daily gear prizes, $3,500 gift card grand prize | 2026-12-23 | Web | Daily, email only, each prize separately | No | No | — |
+| [Game Show Network 25 Days of Christmas](https://www.gameshownetwork.com/25daysofchristmas) | $25–$100 gift cards | 2026-12-25 | Web | Daily wheel spin after form | No | No | [Rules](https://www.gameshownetwork.com/25-days-of-christmas-official-rules) |
+| [Kinder Bueno Yes Bueno](https://www.kinder.com/us/en/xp/game-day-sweeps/) | $50,000 cash | 2027-02-28 | Web | Daily instant-win form | No | No | — |
+| [Nutella Playbook](https://www.nutella.com/us/en/xp/playbook/) | Trip for four to Europe | 2027-03-31 | Web | Daily instant-win form | No | No | — |
 
 ## Manual only (account, app, or in-store — enter these yourself)
 
-| Promotion | Prize | Ends | How to enter | Account required | New account | Rules |
-| --- | --- | --- | --- | --- | --- | --- |
-| [Newegg Holiday Gift Arcade](https://www.newegg.com/d/gift-idea) | $5–$100 promo gift cards | 2026-12-19 | Log in, play daily in the arcade | Yes | If none | — |
-| [Starbucks for Life](https://www.starbucksforlife.com/hub) | 30 years of Starbucks | 2026-12-21 | Log in, claim daily free play | Yes | If none | — |
-| [My Place Hotels 12 Days](https://www.myplacehotels.com/12-days-of-stay-rewarded-reveals) | Free stays and prizes | 2026-12-21 | Daily entry as Stay Rewarded member, or by mail | Yes | If none | — |
-| [Slickdeals 12 Days of Giveaways](https://slickdeals.net/giveaway/daily-draw/2026-12-15/) | Daily prizes, $3,000 finale | 2026-12-24 | Log in, enter each daily draw | Yes | If none | — |
-| [Michaels Countdown to Craftsmas](https://www.michaels.com/) | $100 gift cards, $10,000 cash | 2026-12-24 | Ask a store associate for a free calendar, open the Black Friday door | No | No | [Rules](https://www.michaels.com/lp/holiday-challenge-terms-conditions) |
-| [Habit Burger Free Habit for a Year](https://www.habitburger.com/) | $20/week for 52 weeks, 60 winners | 2026-12-29 | Redeem each week's MyHabit offer, or mail a free entry weekly | Yes | If none | [Rules](http://habitburger.com/holiday-sweepstakes-terms) |
-| [Starbucks Uncap, Scan & Win](https://uncapstars.starbucks.com) | A year of Starbucks | 2026-12-31 | Log in, play once daily | Yes | If none | — |
-| [Circle K 31 Days](https://www.circlek.com/contests-and-games) | $25,000 grand prize, instant prizes | 2026-12-31 | Daily scratch in the Circle K app, or daily online form for grand-prize entry only | Yes (app) | If none | — |
-| [Burger King Snoopy's Holiday Hangout](https://www.bk.com/campaigns/holidayhangout) | Free food and Crowns | 2026-12-31 | Log in to Royal Perks in app/site, play daily | Yes | If none | — |
-| [Coca-Cola Holiday Sweepstakes](https://www.coca-cola.com/us/en/offerings/holiday-sweeps) | Alaska trip for two, instant prizes | 2027-01-03 | Log in, spin the wheel daily | Yes | If none | [Rules](https://www.coca-cola.com/us/en/legal/coca-cola-holiday-sweepstakes) |
-| [ECS Tuning & Turner Motorsport Holiday](https://spintowin.ecstuning.com/) | $10,000 store credit or $5,000 cash | 2027-01-04 | Register and play daily on both sites | Yes | Yes | [Rules](https://spintowin.ecstuning.com/rules/) |
-| [Taco Bell Nacho Fries for Life](https://www.tacobell.com/) | $4,700 gift cards, 5 winners | 2027-01-06 | No web entry page: register for the sweepstakes in the Taco Bell app first (required), then buy qualifying Nacho Fries in the app (max 5 entries/day) or mail a free entry (postmark by 1/6, received by 1/14; address in rules) | Yes | If none | [Rules](https://www.tacobell.com/legal/nacho-fries-for-life) |
+| Promotion | Prize | Ends | Where | How to enter | Account required | New account | Rules |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Newegg Holiday Gift Arcade](https://www.newegg.com/d/gift-idea) | $5–$100 promo gift cards | 2026-12-19 | Web | Log in, play daily in the arcade | Yes | If none | — |
+| [Starbucks for Life](https://www.starbucksforlife.com/hub) | 30 years of Starbucks | 2026-12-21 | Web | Log in, claim daily free play | Yes | If none | — |
+| [My Place Hotels 12 Days](https://www.myplacehotels.com/12-days-of-stay-rewarded-reveals) | Free stays and prizes | 2026-12-21 | Web | Daily entry as Stay Rewarded member, or by mail | Yes | If none | — |
+| [Slickdeals 12 Days of Giveaways](https://slickdeals.net/giveaway/daily-draw/2026-12-15/) | Daily prizes, $3,000 finale | 2026-12-24 | App / Web | Log in, enter each daily draw | Yes | If none | — |
+| [Michaels Countdown to Craftsmas](https://www.michaels.com/) | $100 gift cards, $10,000 cash | 2026-12-24 | In-store | Ask a store associate for a free calendar, open the Black Friday door | No | No | [Rules](https://www.michaels.com/lp/holiday-challenge-terms-conditions) |
+| [Habit Burger Free Habit for a Year](https://www.habitburger.com/) | $20/week for 52 weeks, 60 winners | 2026-12-29 | App | Redeem each week's MyHabit offer, or mail a free entry weekly | Yes | If none | [Rules](http://habitburger.com/holiday-sweepstakes-terms) |
+| [Starbucks Uncap, Scan & Win](https://uncapstars.starbucks.com) | A year of Starbucks | 2026-12-31 | Web | Log in, play once daily | Yes | If none | — |
+| [Circle K 31 Days](https://www.circlek.com/contests-and-games) | $25,000 grand prize, instant prizes | 2026-12-31 | App | Daily scratch in the Circle K app, or daily online form for grand-prize entry only | Yes (app) | If none | — |
+| [Burger King Snoopy's Holiday Hangout](https://www.bk.com/campaigns/holidayhangout) | Free food and Crowns | 2026-12-31 | Web / App | Log in to Royal Perks in app/site, play daily | Yes | If none | — |
+| [Coca-Cola Holiday Sweepstakes](https://www.coca-cola.com/us/en/offerings/holiday-sweeps) | Alaska trip for two, instant prizes | 2027-01-03 | Web | Log in, spin the wheel daily | Yes | If none | [Rules](https://www.coca-cola.com/us/en/legal/coca-cola-holiday-sweepstakes) |
+| [ECS Tuning & Turner Motorsport Holiday](https://spintowin.ecstuning.com/) | $10,000 store credit or $5,000 cash | 2027-01-04 | Web | Register and play daily on both sites | Yes | Yes | [Rules](https://spintowin.ecstuning.com/rules/) |
+| [Taco Bell Nacho Fries for Life](https://www.tacobell.com/) | $4,700 gift cards, 5 winners | 2027-01-06 | App + Mail | No web entry page: register for the sweepstakes in the Taco Bell app first (required), then buy qualifying Nacho Fries in the app (max 5 entries/day) or mail a free entry (postmark by 1/6, received by 1/14; address in rules) | Yes | If none | [Rules](https://www.tacobell.com/legal/nacho-fries-for-life) |
 
 ## Enter with eyes open (trade-offs — your call)
 
 These are free to enter, but each asks something extra of you. Read the trade-off and decide for yourself.
 
-| Promotion | Prize | Ends | How to enter | Account required | New account | Rules |
-| --- | --- | --- | --- | --- | --- | --- |
-| [Smoothie King Healthy Habits](https://games.partech.com/direct/healthy-habit-holiday-amoe-step-1) | $25,000 cash | 2026-12-26 | Free entry requires mailing a postcard (postmark by 12/28); most instant prizes are $2 rewards. Free entry: online form, then mail a postcard (postmark by 12/28); or scan rewards code with purchase | Yes | If none | [Rules](https://www.smoothieking.com/landing-pages/healthy-habits-giveaway-game-rules/) |
-| [Lay's Happy Holi-Lays](https://happyholi-lays.com) | Le Creuset cookware, chip bowls, sweaters | 2026-12-27 | Rules explicitly void AI/script/bot entries — play manually only. Register, request a free code by email, enter code to play daily (or scan a qualifying bag) | Yes | Yes | [Rules](https://www.happyholi-lays.com/rules/) |
-| [Intuit QuickBooks Free for All](https://www.qbfreeforall.com/) | Trip for two or $1,000 cash | 2026-12-31 | Must open a new QuickBooks Free account; anyone with an account before 2026-12-01 cannot win; one entry per person for the whole promotion. Enter email, then open a new QuickBooks Free account with the same email | Yes | Yes | — |
-| [American Eagle Wrapped in Wins](https://www.wrappedinwinssweeps.com/) | $25–$100 gift cards, $20,000 cash | 2026-12-31 | Instant-win play does not enter the $20,000 cash drawing — that needs mail-in, card purchase, or mobile wallet. Register, play instant-win daily; cash drawing via mail-in, card purchase, or mobile wallet (max 15) | Yes | Yes | [Rules](https://synchrony.promo.eprize.com/wrappedinwinssweeps/public/fulfillment/rules.pdf) |
+| Promotion | Prize | Ends | Where | How to enter | Account required | New account | Rules |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Smoothie King Healthy Habits](https://games.partech.com/direct/healthy-habit-holiday-amoe-step-1) | $25,000 cash | 2026-12-26 | Web + Mail | Free entry requires mailing a postcard (postmark by 12/28); most instant prizes are $2 rewards. Free entry: online form, then mail a postcard (postmark by 12/28); or scan rewards code with purchase | Yes | If none | [Rules](https://www.smoothieking.com/landing-pages/healthy-habits-giveaway-game-rules/) |
+| [Lay's Happy Holi-Lays](https://happyholi-lays.com) | Le Creuset cookware, chip bowls, sweaters | 2026-12-27 | Web | Rules explicitly void AI/script/bot entries — play manually only. Register, request a free code by email, enter code to play daily (or scan a qualifying bag) | Yes | Yes | [Rules](https://www.happyholi-lays.com/rules/) |
+| [Intuit QuickBooks Free for All](https://www.qbfreeforall.com/) | Trip for two or $1,000 cash | 2026-12-31 | Web | Must open a new QuickBooks Free account; anyone with an account before 2026-12-01 cannot win; one entry per person for the whole promotion. Enter email, then open a new QuickBooks Free account with the same email | Yes | Yes | — |
+| [American Eagle Wrapped in Wins](https://www.wrappedinwinssweeps.com/) | $25–$100 gift cards, $20,000 cash | 2026-12-31 | Web + Mail | Instant-win play does not enter the $20,000 cash drawing — that needs mail-in, card purchase, or mobile wallet. Register, play instant-win daily; cash drawing via mail-in, card purchase, or mobile wallet (max 15) | Yes | Yes | [Rules](https://synchrony.promo.eprize.com/wrappedinwinssweeps/public/fulfillment/rules.pdf) |
 
 ## One-time entries (enter once, then wait for the draw)
 
-| Promotion | Prize | Ends | How to enter | Account required | New account | Rules |
-| --- | --- | --- | --- | --- | --- | --- |
-| [Straight Up Digital Christmas Giveaway](https://straight-up-digital.com/giveaway/) | 90 lifetime software licenses | 2026-12-26 | Web form, then click the confirmation email link | No | No | — |
-| [RackNerd Christmas Giveaway](https://gleam.io/mYdV7/racknerdlowendbox-december-2026-giveaway) | ROG Xbox handheld, AirPods Pro 3 | 2026-12-31 | Complete Gleam actions (visit/follow tasks) | Gleam verification | If none | [Details](https://lowendbox.com/blog/giveaway-racknerds-massive-christmas-2026-giveaway-has-started-win-an-asus-rog-xbox-handheld-apple-airpods-pro-3-and-tons-more-get-a-1gb-vps-for-only-15-98-year/) |
-| [Supercuts Holiday Challenge](https://www.supercuts.com/holiday) | $400 gift cards, 10 winners | 2027-01-31 | Email entry with 3–5 sentences on why you like Supercuts | No | No | — |
+| Promotion | Prize | Ends | Where | How to enter | Account required | New account | Rules |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Straight Up Digital Christmas Giveaway](https://straight-up-digital.com/giveaway/) | 90 lifetime software licenses | 2026-12-26 | Web | Web form, then click the confirmation email link | No | No | — |
+| [RackNerd Christmas Giveaway](https://gleam.io/mYdV7/racknerdlowendbox-december-2026-giveaway) | ROG Xbox handheld, AirPods Pro 3 | 2026-12-31 | Web | Complete Gleam actions (visit/follow tasks) | Gleam verification | If none | [Details](https://lowendbox.com/blog/giveaway-racknerds-massive-christmas-2026-giveaway-has-started-win-an-asus-rog-xbox-handheld-apple-airpods-pro-3-and-tons-more-get-a-1gb-vps-for-only-15-98-year/) |
+| [Supercuts Holiday Challenge](https://www.supercuts.com/holiday) | $400 gift cards, 10 winners | 2027-01-31 | Email | Email entry with 3–5 sentences on why you like Supercuts | No | No | — |
 
 ---
 
