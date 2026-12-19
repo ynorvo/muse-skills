@@ -35,7 +35,6 @@ Column notes: **Where** = where you actually play/enter (Web, App, In-store, Mai
 | [Burger King Snoopy's Holiday Hangout](https://www.bk.com/campaigns/holidayhangout) | Free food and Crowns | 2026-12-31 | Web / App | Log in to Royal Perks in app/site, play daily | Yes | If none | — |
 | [Coca-Cola Holiday Sweepstakes](https://www.coca-cola.com/us/en/offerings/holiday-sweeps) | Alaska trip for two, instant prizes | 2027-01-03 | Web | Log in, spin the wheel daily | Yes | If none | [Rules](https://www.coca-cola.com/us/en/legal/coca-cola-holiday-sweepstakes) |
 | [ECS Tuning & Turner Motorsport Holiday](https://spintowin.ecstuning.com/) | $10,000 store credit or $5,000 cash | 2027-01-04 | Web | Register and play daily on both sites | Yes | Yes | [Rules](https://spintowin.ecstuning.com/rules/) |
-| [Taco Bell Nacho Fries for Life](https://www.tacobell.com/) | $4,700 gift cards, 5 winners | 2027-01-06 | App + Mail | No web entry page: one-time registration in the Taco Bell app first ("Win a Lifetime of Nacho Fries" form, once per person, required), then earn entries by buying qualifying Nacho Fries in the app (max 5 entries/day) or mail free entries (max 5/day by postmark; postmark by 1/6, received by 1/14; address in rules) | Yes | If none | [Rules](https://www.tacobell.com/legal/nacho-fries-for-life) |
 
 ## Enter with eyes open (trade-offs — your call)
 
@@ -55,6 +54,7 @@ These are free to enter, but each asks something extra of you. Read the trade-of
 | [Straight Up Digital Christmas Giveaway](https://straight-up-digital.com/giveaway/) | 90 lifetime software licenses | 2026-12-26 | Web | Web form, then click the confirmation email link | No | No | — |
 | [RackNerd Christmas Giveaway](https://gleam.io/mYdV7/racknerdlowendbox-december-2026-giveaway) | ROG Xbox handheld, AirPods Pro 3 | 2026-12-31 | Web | Complete Gleam actions (visit/follow tasks) | Gleam verification | If none | [Details](https://lowendbox.com/blog/giveaway-racknerds-massive-christmas-2026-giveaway-has-started-win-an-asus-rog-xbox-handheld-apple-airpods-pro-3-and-tons-more-get-a-1gb-vps-for-only-15-98-year/) |
 | [Supercuts Holiday Challenge](https://www.supercuts.com/holiday) | $400 gift cards, 10 winners | 2027-01-31 | Email | Email entry with 3–5 sentences on why you like Supercuts | No | No | — |
+| [Taco Bell Nacho Fries for Life](https://www.tacobell.com/) | $4,700 gift cards, 5 winners | 2027-01-06 | App + Mail | One-time registration in the Taco Bell app first ("Win a Lifetime of Nacho Fries" form, once per person, required). Note: app entries require buying Nacho Fries, so they are not free — the only free entry path is mail (max 5/day by postmark; postmark by 1/6, received by 1/14; address in rules) | Yes | If none | [Rules](https://www.tacobell.com/legal/nacho-fries-for-life) |
 
 ---
 
