@@ -6,7 +6,7 @@ Want your Muse to enter these for you automatically? Install the [Free Sweepstak
 
 New to Muse? You are welcome to use my invite code **2AFUZP** — enter it in Settings within 48 hours of joining to get 1B tokens. Entirely voluntary.
 
-Last updated: 2026-12-18. Always check the official rules for eligibility, entry limits, and exact end times before entering. Only free entry paths are listed; anything requiring a purchase or a fee is excluded.
+Last updated: 2026-12-19. Always check the official rules for eligibility, entry limits, and exact end times before entering. Only free entry paths are listed; anything requiring a purchase or a fee is excluded.
 
 Column notes: **Where** = where you actually play/enter (Web, App, In-store, Mail, Email). **Account required** = you must be logged into an account to enter. **New account** = entry requires registering a new account for this promotion ("If none" means only if you don't already have that brand's free account).
 
@@ -35,7 +35,7 @@ Column notes: **Where** = where you actually play/enter (Web, App, In-store, Mai
 | [Burger King Snoopy's Holiday Hangout](https://www.bk.com/campaigns/holidayhangout) | Free food and Crowns | 2026-12-31 | Web / App | Log in to Royal Perks in app/site, play daily | Yes | If none | — |
 | [Coca-Cola Holiday Sweepstakes](https://www.coca-cola.com/us/en/offerings/holiday-sweeps) | Alaska trip for two, instant prizes | 2027-01-03 | Web | Log in, spin the wheel daily | Yes | If none | [Rules](https://www.coca-cola.com/us/en/legal/coca-cola-holiday-sweepstakes) |
 | [ECS Tuning & Turner Motorsport Holiday](https://spintowin.ecstuning.com/) | $10,000 store credit or $5,000 cash | 2027-01-04 | Web | Register and play daily on both sites | Yes | Yes | [Rules](https://spintowin.ecstuning.com/rules/) |
-| [Taco Bell Nacho Fries for Life](https://www.tacobell.com/) | $4,700 gift cards, 5 winners | 2027-01-06 | App + Mail | No web entry page: register for the sweepstakes in the Taco Bell app first (required), then buy qualifying Nacho Fries in the app (max 5 entries/day) or mail a free entry (postmark by 1/6, received by 1/14; address in rules) | Yes | If none | [Rules](https://www.tacobell.com/legal/nacho-fries-for-life) |
+| [Taco Bell Nacho Fries for Life](https://www.tacobell.com/) | $4,700 gift cards, 5 winners | 2027-01-06 | App + Mail | No web entry page: one-time registration in the Taco Bell app first ("Win a Lifetime of Nacho Fries" form, once per person, required), then earn entries by buying qualifying Nacho Fries in the app (max 5 entries/day) or mail free entries (max 5/day by postmark; postmark by 1/6, received by 1/14; address in rules) | Yes | If none | [Rules](https://www.tacobell.com/legal/nacho-fries-for-life) |
 
 ## Enter with eyes open (trade-offs — your call)
 
