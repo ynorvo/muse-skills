@@ -4,6 +4,8 @@ A running list of free-to-enter sweepstakes and instant-win games in the US, upd
 
 Want your Muse to enter these for you automatically? Install the [Free Sweepstakes Scan and Auto-Entry](free-sweepstakes-scan-and-auto-entry/) skill from this repo — it scans for new promotions, sorts them into automatable vs manual-only, and keeps scheduled entry jobs running.
 
+New to Muse? You are welcome to use my invite code **2AFUZP** — enter it in Settings within 48 hours of joining to get 1B tokens. Entirely voluntary.
+
 Last updated: 2026-12-18. Always check the official rules for eligibility, entry limits, and exact end times before entering. Only free entry paths are listed; anything requiring a purchase or a fee is excluded.
 
 Column notes: **Where** = where you actually play/enter (Web, App, In-store, Mail, Email). **Account required** = you must be logged into an account to enter. **New account** = entry requires registering a new account for this promotion ("If none" means only if you don't already have that brand's free account).
