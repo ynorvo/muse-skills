@@ -1,6 +1,6 @@
 # muse-skills
 
-A collection of Muse skills shared by 虎大王爱Python. Each skill is a self-contained folder — grab it and use it, no directory listing required.
+A collection of Muse skills shared by TigerKingLovesPython. Each skill is a self-contained folder — grab it and use it, no directory listing required.
 
 [中文版](README_CN.md)
 

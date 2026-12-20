@@ -1,6 +1,6 @@
 # muse-skills
 
-虎大王爱Python 的 Muse 技能（skills）合集。每个技能都是自包含的文件夹，拿走就能用，不用等任何目录站收录。
+TigerKingLovesPython 的 Muse 技能（skills）合集。每个技能都是自包含的文件夹，拿走就能用，不用等任何目录站收录。
 
 **[免费抽奖清单](free-sweepstakes-list.md)**——当前可参加的美国免费抽奖活动，分「Muse 能替你自动报」和「只能手动」两类，每周三、周日更新。Watch 本仓库，清单更新时第一时间收到通知。
 
@@ -30,4 +30,4 @@
 
 ---
 
-Skills for Muse (Meta's personal AI agent), shared by 虎大王爱Python. Each folder is a self-contained skill: download it, hand the files to your Muse, and it can run the workflow for you.
+Skills for Muse (Meta's personal AI agent), shared by TigerKingLovesPython. Each folder is a self-contained skill: download it, hand the files to your Muse, and it can run the workflow for you.

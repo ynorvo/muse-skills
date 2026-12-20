@@ -58,4 +58,4 @@ These are free to enter, but each asks something extra of you. Read the trade-of
 
 ---
 
-Maintained by 虎大王爱Python with Muse. Found a free sweepstakes that should be on this list, or one that has ended? Open an issue.
+Maintained by TigerKingLovesPython with Muse. Found a free sweepstakes that should be on this list, or one that has ended? Open an issue.
