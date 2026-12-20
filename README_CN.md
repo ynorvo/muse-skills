@@ -11,6 +11,7 @@
 | [microsoft-rewards-daily-tasks](microsoft-rewards-daily-tasks/) | 羊毛党 / 自动化 | 让 Muse 每天自动完成 Microsoft Rewards 全部网页任务：Daily Set、Explore on Bing、月度 punch card、Keep earning 测验、待领取积分，最后用搜索框逐个输入的方式把 Bing 搜索分搜满，并发一份日报。含完整的踩坑经验（搜索顺序、上限以 Points breakdown 实读为准、搜索节奏不能赶）和红线（不兑换、不抽奖、不做 Refer）。 |
 | [microsoft-rewards-total-prize-drop](microsoft-rewards-total-prize-drop/) | 羊毛党 / 抽奖 | Microsoft Rewards「Total Prize Drop」百万美元抽奖的玩法说明与每日参与流程：免费入口、636 分封顶的积分兑换口径、开奖与合规注意事项。含国区说明：中国大陆只有每日即时赢（Prize Giveaway），不在大奖抽奖名单内。 |
 | [free-sweepstakes-scan-and-auto-entry](free-sweepstakes-scan-and-auto-entry/) | 羊毛党 / 抽奖 | Free Sweepstakes Scan and Auto-Entry：让 Muse 定期扫描新的免费抽奖活动（默认每周三、周日，节奏可调），分成能自动报名的和只能手动的，能自动报的创建定时任务持续参加。个人信息先和用户确认才用；SSN 等敏感信息坚决不用；收费或必须消费的活动一律跳过；账号绑定的活动列出来由用户自己判断是否手动参加。不硬编码任何个人信息。 |
+| [steam-free-game-claim](steam-free-game-claim/) | 羊毛党 / 游戏 | Steam Free Game Claim：让 Muse 全程代领免费 Steam 游戏（或通过 Steam 绑定活动赚的 key）——优先用用户已有的 Steam 账号，没有就由 Muse 注册新号；OpenID 绑定、加愿望单、领徽章、key 到账跟进一条龙。含实测踩坑：Steam Guard 验证码格子拒绝自动填写、游戏详情隐私没公开会让徽章悄悄锁住、注册 CAPTCHA 过不去时的接管路线。只参加免费活动，一号一领。 |
 
 ## 怎么安装
 
