@@ -5,9 +5,11 @@ Modes:
   maintain     Remove rows whose Ends date has passed, sort each table by
                Ends date, refresh the "Last updated" stamp.
   check-links  HTTP-check every promotion/rules link; write dead ones
-               (404/410 or DNS failure) to dead-links.txt. Bot-blocked
-               responses (403/429 etc.) are NOT reported: many promo
-               sites block datacenter IPs while working fine for humans.
+               (404/410 only) to dead-links.txt. Bot-blocked responses
+               (403/429) and unreachable hosts are NOT reported: promo
+               sites routinely block datacenter IPs (GitHub Actions
+               included) while working fine for humans, so only a
+               definitive 404/410 counts as dead.
 
 Judgment work (finding promotions, verifying rules, classifying) stays
 with the Muse scan; this script only does what a script can prove.
@@ -90,7 +92,7 @@ def check_links():
         except Exception:
             status = 0  # DNS / connection failure
         print(f"{status} {url}")
-        if status in (0, 404, 410):
+        if status in (404, 410):
             dead.append(f"- {url} (HTTP {status or 'unreachable'})")
     open("dead-links.txt", "w", encoding="utf-8").write("\n".join(dead))
     print(f"{len(dead)} dead link(s) of {len(urls)} checked.")
