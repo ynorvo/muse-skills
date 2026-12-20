@@ -1,0 +1,61 @@
+name: Maintain free sweepstakes list
+
+# Deterministic upkeep only: prune expired rows, sort by end date,
+# check links. Finding/classifying promotions stays with the Muse scan
+# (Wed/Sun ~11:23 ET); this runs just before it. Cron is UTC and does
+# not follow US daylight saving, so local time drifts by an hour —
+# harmless here.
+on:
+  schedule:
+    - cron: "0 15 * * 0,3"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency: maintain-list
+
+jobs:
+  maintain:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Prune expired rows and sort by end date
+        env:
+          TZ: America/New_York
+        run: python3 scripts/maintain_list.py maintain
+
+      - name: Commit if the list changed
+        run: |
+          if git diff --quiet free-sweepstakes-list.md; then
+            echo "No changes."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add free-sweepstakes-list.md
+            git commit -m "Prune expired sweepstakes, sort by end date"
+            git push
+          fi
+
+      - name: Check promotion and rules links
+        run: python3 scripts/maintain_list.py check-links
+
+      - name: Open an issue for dead links
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -s dead-links.txt ]; then
+            title="Dead links in free-sweepstakes-list.md"
+            existing=$(gh issue list --state open --search "$title in:title" --json number --jq length)
+            if [ "$existing" = "0" ]; then
+              { echo "These links returned 404/410 or were unreachable in the scheduled check. Verify by hand before removing — some sites block datacenter IPs."
+                echo
+                cat dead-links.txt
+              } > issue-body.md
+              gh issue create --title "$title" --body-file issue-body.md
+            else
+              echo "Dead-link issue already open; not duplicating."
+            fi
+          fi
