@@ -17,7 +17,6 @@ Column notes: **Where** = where you actually play/enter (Web, App, In-store, Mai
 | [Boost Mobile 12 Days of Giveaways](https://boost12daysofgiveaways.com/) | $1,000 Visa gift card, Samsung devices | 2026-12-20 | Web | Daily web form | No | No | — |
 | [REP Fitness 12 Days of Liftmas](https://repfitness.com/pages/12-days-of-liftmas) | Daily gear prizes, $3,500 gift card grand prize | 2026-12-23 | Web | Daily, email only, each prize separately | No | No | — |
 | [Game Show Network 25 Days of Christmas](https://www.gameshownetwork.com/25daysofchristmas) | $25–$100 gift cards | 2026-12-25 | Web | Daily wheel spin after form | No | No | [Rules](https://www.gameshownetwork.com/25-days-of-christmas-official-rules) |
-| [JSX 12 Days of Winter](https://app.viralsweep.com/sweeps/full/b9b139-244712) | Daily travel prizes, Cabo trip for two finale | 2026-12-27 | Web | Email form; entry periods overlap, so one entry covers every open period — enter sparingly (e.g. Dec 21 and Dec 24), not daily | No | No | — |
 | [Kinder Bueno Yes Bueno](https://www.kinder.com/us/en/xp/game-day-sweeps/) | $50,000 cash | 2027-02-28 | Web | Daily instant-win form | No | No | — |
 | [Nutella Playbook](https://www.nutella.com/us/en/xp/playbook/) | Trip for four to Europe | 2027-03-31 | Web | Daily instant-win form | No | No | — |
 
