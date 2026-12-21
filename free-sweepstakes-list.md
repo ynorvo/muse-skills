@@ -6,7 +6,7 @@ Want your Muse to enter these for you automatically? Install the [Free Sweepstak
 
 New to Muse? You are welcome to use my invite code **2AFUZP** — enter it in Settings within 48 hours of joining to get 1B tokens. Entirely voluntary.
 
-Last updated: 2026-12-20. Always check the official rules for eligibility, entry limits, and exact end times before entering. Only free entry paths are listed; anything requiring a purchase or a fee is excluded.
+Last updated: 2026-12-21. Always check the official rules for eligibility, entry limits, and exact end times before entering. Only free entry paths are listed; anything requiring a purchase or a fee is excluded.
 
 Column notes: **Where** = where you actually play/enter (Web, App, In-store, Mail, Email). **Account required** = you must be logged into an account to enter. **New account** = entry requires registering a new account for this promotion ("If none" means only if you don't already have that brand's free account).
 
@@ -17,6 +17,7 @@ Column notes: **Where** = where you actually play/enter (Web, App, In-store, Mai
 | [Boost Mobile 12 Days of Giveaways](https://boost12daysofgiveaways.com/) | $1,000 Visa gift card, Samsung devices | 2026-12-20 | Web | Daily web form | No | No | — |
 | [REP Fitness 12 Days of Liftmas](https://repfitness.com/pages/12-days-of-liftmas) | Daily gear prizes, $3,500 gift card grand prize | 2026-12-23 | Web | Daily, email only, each prize separately | No | No | — |
 | [Game Show Network 25 Days of Christmas](https://www.gameshownetwork.com/25daysofchristmas) | $25–$100 gift cards | 2026-12-25 | Web | Daily wheel spin after form | No | No | [Rules](https://www.gameshownetwork.com/25-days-of-christmas-official-rules) |
+| [JSX 12 Days of Winter](https://linktr.ee/flyjsx) | Daily travel prizes; Day 12: Cabo flights for two + 6 nights at Nobu Los Cabos ($5,000) | 2026-12-27 | Web | Entry link changes daily — use the current day's link in JSX's Instagram bio (linktr.ee/flyjsx). One entry per 3-day period; an entry counts for every period open at that time, so entering Dec 21 and Dec 24 covers the remaining rounds | No | No | — |
 | [Kinder Bueno Yes Bueno](https://www.kinder.com/us/en/xp/game-day-sweeps/) | $50,000 cash | 2027-02-28 | Web | Daily instant-win form | No | No | — |
 | [Nutella Playbook](https://www.nutella.com/us/en/xp/playbook/) | Trip for four to Europe | 2027-03-31 | Web | Daily instant-win form | No | No | — |
 
