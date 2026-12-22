@@ -6,7 +6,7 @@ A collection of Muse skills shared by TigerKingLovesPython. Each skill is a self
 
 **[Free Sweepstakes List](free-sweepstakes-list.md)** — current free-to-enter US sweepstakes, sorted into "Muse can enter these for you" and "manual only", updated every Tuesday, Thursday, and Saturday. Watch this repository to get notified when the list changes.
 
-**[Freebies](freebies/)** and **[Money Makers](money-makers/)** — current retail freebies (net $0) and money-maker deals (coupons + rebates exceed what you pay), curated from my deals board.
+**[Freebies](freebies/)** and **[Money Makers](money-makers/)** — current retail freebies (net $0) and money-maker deals (coupons + rebates exceed what you pay), curated from my deals board, updated every Tuesday, Thursday, and Saturday. Amounts are tax excluded — you may still pay the sales tax.
 
 ## Skills
 
