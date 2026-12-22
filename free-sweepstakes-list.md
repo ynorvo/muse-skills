@@ -1,6 +1,6 @@
 # Free Sweepstakes List
 
-A running list of free-to-enter sweepstakes and instant-win games in the US, updated every **Wednesday and Sunday**. Watch this repository to get notified when the list changes.
+A running list of free-to-enter sweepstakes and instant-win games in the US, updated every **Tuesday, Thursday, and Saturday**. Watch this repository to get notified when the list changes.
 
 Want your Muse to enter these for you automatically? Install the [Free Sweepstakes Scan and Auto-Entry](free-sweepstakes-scan-and-auto-entry/) skill from this repo — it scans for new promotions, sorts them into automatable vs manual-only, and keeps scheduled entry jobs running.
 
