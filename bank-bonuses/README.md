@@ -48,6 +48,8 @@ If you already have the account/card, referring friends often pays as well as â€
 | Chase Sapphire cards | 15,000 points per approved friend | 100,000 points/yr | From 2027-01-07, no reward if the friend already holds another Sapphire |
 | Chase IHG cards | 10,000 points per approved friend | 50,000 points/yr | |
 | Chase Freedom cards | $50 cash back per approved friend | $500/yr | |
+| Bank of America Customized Cash / Unlimited Cash / Travel Rewards | $100 cash back (or 10,000 points) per approved friend | $500/yr (5 friends) | New in 2026 and targeted â€” check the Refer-a-Friend page in the BofA app/online banking to see if your account has it. Friend gets the public welcome offer |
+| OnePay deposit account | $200 cash back (OnePay Points) per friend | 10 referrals | Friend gets $50; friend must direct-deposit $500+ in a calendar month within 45 days of opening. Current bonus term ends 2027-01-05. Link is in the OnePay app Discover tab (contact sync required) |
 | Chase Prime Visa / Amazon Visa | $50 Amazon gift card per approved friend | $500/yr | |
 | [Chase checking/savings Refer-A-Friend](https://www.chase.com/personal/offers/refer-a-friend) | $50 per eligible account a friend opens | $500/yr (10 accounts) | Friend opening both checking and savings = $100 to you. Your account must be open ~30 days before you can refer. Friend's bonus is the same as the public offer |
 | SoFi Checking and Savings | $75, or $100 with direct deposit / $5,000+ deposits | $10,000/yr across SoFi bonuses | Friend gets $25 (limited-time $50 for first 20,000 referrals) for depositing $10+ within 25 days; must be their first SoFi product |
