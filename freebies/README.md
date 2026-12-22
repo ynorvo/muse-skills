@@ -1,6 +1,8 @@
 # Freebies — Retail Freebies (net $0)
 
-Free products at US retailers via coupons, rebates, and rewards, curated from my deals board. Last updated: 2026-12-22.
+Free products at US retailers via coupons, rebates, and rewards, curated from my deals board. All amounts below are **tax excluded**: rebates and coupons cover the shelf price, but sales tax is usually not refunded — so even a "free" or money-maker deal can still cost you the tax on what you buy.
+
+Last updated: 2026-12-22.
 
 **Read before buying:** prices and stock vary by store — check your store's price and clip/claim the offer in your own account first. Offers marked *(account-targeted)* only exist in some Fetch/Ibotta accounts; if you cannot find the offer in your app, do not buy expecting the rebate. Tax is usually not covered. Deals end when coupons/offers disappear, sometimes before the listed date.
 
