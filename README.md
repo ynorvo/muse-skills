@@ -8,6 +8,8 @@ A collection of Muse skills shared by TigerKingLovesPython. Each skill is a self
 
 **[Freebies](freebies/)** and **[Money Makers](money-makers/)** — current retail freebies (net $0) and money-maker deals (coupons + rebates exceed what you pay), curated from my deals board, updated every Tuesday, Thursday, and Saturday. Amounts are tax excluded — you may still pay the sales tax.
 
+**[Bank & Credit Card Bonuses](bank-bonuses/)** — current US bank account and credit card sign-up bonuses (Chase, BofA, SoFi, Ink, Sapphire, and more) plus what existing customers earn for referring friends, with the direct-deposit, fee, and tax fine print that decides whether a bonus is actually worth it.
+
 ## Skills
 
 | Skill | Category | Description |

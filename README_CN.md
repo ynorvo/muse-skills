@@ -6,6 +6,8 @@ TigerKingLovesPython 的 Muse 技能（skills）合集。每个技能都是自�
 
 **[Freebies 零售免费品](freebies/)** 和 **[Money Makers 倒赚钱](money-makers/)**——当前零售免费品（净 $0）和倒赚钱 deal（券+返现超过实付），从我的羊毛党看板精选，每周二、周四、周六更新。金额为税前口径，可能还要付销售税。
 
+**[Bank & Credit Card Bonuses 银行/信用卡开户优惠](bank-bonuses/)**——当前美国银行账户与信用卡开户奖励（Chase、BofA、SoFi、Ink、Sapphire 等），以及老用户 refer 朋友能拿多少，附 direct deposit 定义、月费、税务这些决定奖励值不值得拿的细则。
+
 ## 技能列表
 
 | 技能 | 类别 | 说明 |
