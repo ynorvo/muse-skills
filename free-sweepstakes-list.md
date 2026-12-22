@@ -10,7 +10,7 @@ Last updated: 2026-12-22. Always check the official rules for eligibility, entry
 
 Column notes: **Where** = where you actually play/enter (Web, App, In-store, Mail, Email). **Browser** = which browser Muse should use: "Cloud OK" = Muse's cloud browser works; "Local browser" = use your own computer/phone browser (site blocks cloud IPs, or you must already be logged in there). **Account required** = you must be logged into an account to enter. **New account** = entry requires registering a new account for this promotion ("If none" means only if you don't already have that brand's free account).
 
-## Muse can enter these for you (web form, no account needed)
+## Muse can enter these for you (web form; local-browser ones need you logged in there)
 
 | Promotion | Prize | Ends | Where | Browser | How to enter | Account required | New account | Rules |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19,6 +19,10 @@ Column notes: **Where** = where you actually play/enter (Web, App, In-store, Mai
 | [JSX 12 Days of Winter](https://linktr.ee/flyjsx) | Daily travel prizes; Day 12: Cabo flights for two + 6 nights at Nobu Los Cabos ($5,000) | 2026-12-27 | Web | Cloud OK | Entry link changes daily — use the current day's link in JSX's Instagram bio (linktr.ee/flyjsx). One entry per 3-day period; an entry counts for every period open at that time, so entering Dec 21 and Dec 24 covers the remaining rounds | No | No | — |
 | [Kinder Bueno Yes Bueno](https://www.kinder.com/us/en/xp/game-day-sweeps/) | $50,000 cash | 2027-02-28 | Web | Cloud OK | Daily instant-win form | No | No | — |
 | [Nutella Playbook](https://www.nutella.com/us/en/xp/playbook/) | Trip for four to Europe | 2027-03-31 | Web | Cloud OK | Daily instant-win form | No | No | — |
+| [Coca-Cola Holiday Sweepstakes](https://www.coca-cola.com/us/en/offerings/holiday-sweeps) | Alaska trip for two, instant prizes | 2027-01-03 | Web | Local browser (logged in) | Log in, spin the wheel daily | Yes | If none | [Rules](https://www.coca-cola.com/us/en/legal/coca-cola-holiday-sweepstakes) |
+| [ECS Tuning & Turner Motorsport Holiday](https://spintowin.ecstuning.com/) | $10,000 store credit or $5,000 cash | 2027-01-04 | Web | Local browser (logged in) | Register and play daily on both sites | Yes | Yes | [Rules](https://spintowin.ecstuning.com/rules/) |
+| [smartwater Elevation Summit](https://www.coca-cola.com/us/en/offerings/smartwater/wellness-summit-pvolve-sweepstakes) | Los Angeles trip for two, event tickets | 2027-01-11 | Web | Local browser (logged in) | Log in to a Coca-Cola account and enter daily (first prizes only for eligible Southern California ZIPs) | Yes | If none | [Rules](https://www.coca-cola.com/us/en/legal/wellness-summit-pvolve-sweepstakes) |
+
 
 ## Manual only (account, app, or in-store — enter these yourself)
 
@@ -30,9 +34,6 @@ Column notes: **Where** = where you actually play/enter (Web, App, In-store, Mai
 | [Circle K 31 Days](https://www.circlek.com/contests-and-games) | $25,000 grand prize, instant prizes | 2026-12-31 | App | App | Daily scratch in the Circle K app, or daily online form for grand-prize entry only | Yes (app) | If none | — |
 | [Royal Caribbean Adventure Calendar](https://www.instagram.com/royalcaribbean) | 17 cruises for two across 12 daily posts | 2026-12-31 | Web | Local browser (logged in) | Follow @RoyalCaribbean and comment #RoyalCaribbeanGiveaway on each post (Instagram also tag an adult); once per post per platform, all posts close Dec 31 | Yes | If none | [Rules](https://eprize-content.s3.us-east-1.amazonaws.com/royalcaribbean/264065/rules.html) |
 | [Starbucks Uncap, Scan & Win](https://uncapstars.starbucks.com) | A year of Starbucks | 2026-12-31 | Web | Local browser (logged in) | Log in, play once daily | Yes | If none | — |
-| [Coca-Cola Holiday Sweepstakes](https://www.coca-cola.com/us/en/offerings/holiday-sweeps) | Alaska trip for two, instant prizes | 2027-01-03 | Web | Local browser (logged in) | Log in, spin the wheel daily | Yes | If none | [Rules](https://www.coca-cola.com/us/en/legal/coca-cola-holiday-sweepstakes) |
-| [ECS Tuning & Turner Motorsport Holiday](https://spintowin.ecstuning.com/) | $10,000 store credit or $5,000 cash | 2027-01-04 | Web | Local browser (logged in) | Register and play daily on both sites | Yes | Yes | [Rules](https://spintowin.ecstuning.com/rules/) |
-| [smartwater Elevation Summit](https://www.coca-cola.com/us/en/offerings/smartwater/wellness-summit-pvolve-sweepstakes) | Los Angeles trip for two, event tickets | 2027-01-11 | Web | Local browser (logged in) | Log in to a Coca-Cola account and enter daily (first prizes only for eligible Southern California ZIPs) | Yes | If none | [Rules](https://www.coca-cola.com/us/en/legal/wellness-summit-pvolve-sweepstakes) |
 | [Microsoft Rewards Total Prize Drop](https://rewards.bing.com/sweeps/v5/bonus) | $1,000,000 cash grand prize + two $175,000 Mercedes-Benz budgets | 2027-01-15 | Web | Local browser (logged in) | Log in with your Microsoft account, complete the entry form first, then do free bonus activities and the daily Instant Win search; entries capped at 636 total. Redeeming Rewards points for extra entries is optional — compare the points' gift-card value first | Yes | If none | — |
 
 ## Enter with eyes open (trade-offs — your call)
