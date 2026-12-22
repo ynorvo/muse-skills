@@ -6,7 +6,7 @@ Want your Muse to enter these for you automatically? Install the [Free Sweepstak
 
 New to Muse? You are welcome to use my invite code **2AFUZP** — enter it in Settings within 48 hours of joining to get 1B tokens. Entirely voluntary.
 
-Last updated: 2026-12-21. Always check the official rules for eligibility, entry limits, and exact end times before entering. Only free entry paths are listed; anything requiring a purchase or a fee is excluded.
+Last updated: 2026-12-22. Always check the official rules for eligibility, entry limits, and exact end times before entering. Only free entry paths are listed; anything requiring a purchase or a fee is excluded.
 
 Column notes: **Where** = where you actually play/enter (Web, App, In-store, Mail, Email). **Account required** = you must be logged into an account to enter. **New account** = entry requires registering a new account for this promotion ("If none" means only if you don't already have that brand's free account).
 
@@ -24,8 +24,6 @@ Column notes: **Where** = where you actually play/enter (Web, App, In-store, Mai
 
 | Promotion | Prize | Ends | Where | How to enter | Account required | New account | Rules |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [My Place Hotels 12 Days](https://www.myplacehotels.com/12-days-of-stay-rewarded-reveals) | Free stays and prizes | 2026-12-21 | Web | Daily entry as Stay Rewarded member, or by mail | Yes | If none | — |
-| [Starbucks for Life](https://www.starbucksforlife.com/hub) | 30 years of Starbucks | 2026-12-21 | Web | Log in, claim daily free play | Yes | If none | — |
 | [Slickdeals 12 Days of Giveaways](https://slickdeals.net/giveaway/) | Daily prizes, $3,000 finale | 2026-12-24 | App / Web | Log in, enter each daily draw; entering in the app doubles your entries | Yes | If none | — |
 | [Habit Burger Free Habit for a Year](https://www.habitburger.com/) | $20/week for 52 weeks, 60 winners | 2026-12-29 | App | Redeem each week's MyHabit offer, or mail a free entry weekly | Yes | If none | [Rules](http://habitburger.com/holiday-sweepstakes-terms) |
 | [Burger King Snoopy's Holiday Hangout](https://www.bk.com/campaigns/holidayhangout) | Free food and Crowns | 2026-12-31 | Web / App | Log in to Royal Perks in app/site, play daily | Yes | If none | — |
@@ -58,7 +56,6 @@ These are free to enter, but each asks something extra of you. Read the trade-of
 
 | Promotion | Prize | Ends | Where | How to enter | Account required | New account | Rules |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [NHL Holiday Prize Wheel](https://nhl.witcontests.com/nhl/giveawayIframe/spin/nhl-holiday-261201) | 426 NHL Shop gift codes ($10–$100) | 2026-12-21 | Web | Play manually only — rules void automated entries. One entry for the whole promotion: complete the form and spin (uncheck the pre-checked email marketing box) | No | No | — |
 | [Michaels Countdown to Craftsmas](https://www.michaels.com/) | $100 gift cards, $10,000 cash | 2026-12-24 | In-store | Ask a store associate for a free calendar, open the Black Friday door (limit one calendar per person for the whole promotion) | No | No | [Rules](https://www.michaels.com/lp/holiday-challenge-terms-conditions) |
 | [Straight Up Digital Christmas Giveaway](https://straight-up-digital.com/giveaway/) | 90 lifetime software licenses | 2026-12-26 | Web | Web form, then click the confirmation email link | No | No | — |
 | [Alaska Airlines Skyfari](https://zoo.sandiegozoo.org/alaska-airlines-2026-sweepstakes) | 50,000 Atmos Rewards points | 2026-12-31 | Web | Web form, max three entries per person for the whole promotion (December is the last monthly drawing; winner needs an Atmos account) | No | No | [Rules](https://zoo.sandiegozoo.org/alaska-airlines-skyfari-now-boarding-sweepstakes-terms) |
