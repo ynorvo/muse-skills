@@ -1,6 +1,6 @@
 ---
 name: steam-free-game-claim
-description: Claims a free Steam game or a key earned through a Steam-linked promotion end to end: existing account first, OpenID linking, wishlist and follow tasks, badge claim, and key-delivery follow-up. Use when the user wants a free game or promotion key claimed for them.
+description: "Claims a free Steam game or a key earned through a Steam-linked promotion end to end: existing account first, OpenID linking, wishlist and follow tasks, badge claim, and key-delivery follow-up. Use when the user wants a free game or promotion key claimed for them."
 license: MIT
 metadata:
   author: TigerKingLovesPython

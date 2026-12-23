@@ -1,6 +1,6 @@
 ---
 name: home-auto-insurance-comparison
-description: Compares home, auto, and umbrella insurance bundles on equal coverage: baseline from current declarations pages, same target spec at every carrier, deductible variants with wind/hail scope in writing, annualized totals before ranking, and a no-gap switching checklist. Use when the user is shopping or renewing home or auto insurance.
+description: "Compares home, auto, and umbrella insurance bundles on equal coverage: baseline from current declarations pages, same target spec at every carrier, deductible variants with wind/hail scope in writing, annualized totals before ranking, and a no-gap switching checklist. Use when the user is shopping or renewing home or auto insurance."
 license: MIT
 metadata:
   author: TigerKingLovesPython

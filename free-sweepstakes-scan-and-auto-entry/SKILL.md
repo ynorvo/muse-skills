@@ -1,6 +1,6 @@
 ---
 name: free-sweepstakes-scan-and-auto-entry
-description: Scans for new free-to-enter US sweepstakes on a schedule, sorts them into automatable vs manual-only, and keeps scheduled entry jobs running for the automatable ones, with personal-information and free-only guardrails. Use when the user wants sweepstakes found and entered automatically on an ongoing basis.
+description: "Scans for new free-to-enter US sweepstakes on a schedule, sorts them into automatable vs manual-only, and keeps scheduled entry jobs running for the automatable ones, with personal-information and free-only guardrails. Use when the user wants sweepstakes found and entered automatically on an ongoing basis."
 license: MIT
 metadata:
   author: TigerKingLovesPython

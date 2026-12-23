@@ -1,6 +1,6 @@
 ---
 name: term-life-insurance-comparison
-description: Compares individual term life insurance across captive agents, brokers, no-exam online underwriting, and employer group term: coverage sized from the household, health class on every quote, riders stripped before comparing, and application gates that keep health answers, signing, and payment with the user. Use when the user is shopping for term life insurance.
+description: "Compares individual term life insurance across captive agents, brokers, no-exam online underwriting, and employer group term: coverage sized from the household, health class on every quote, riders stripped before comparing, and application gates that keep health answers, signing, and payment with the user. Use when the user is shopping for term life insurance."
 license: MIT
 metadata:
   author: TigerKingLovesPython

@@ -1,6 +1,6 @@
 ---
 name: microsoft-rewards-total-prize-drop
-description: Explains Microsoft Rewards' Total Prize Drop sweepstakes and runs the daily participation flow: free entry form, 636-entry cap and points-redemption math, drawing dates, compliance notes, and mainland China Instant-Win-only rules. Use when the user asks about Total Prize Drop or wants daily entries handled.
+description: "Explains Microsoft Rewards' Total Prize Drop sweepstakes and runs the daily participation flow: free entry form, 636-entry cap and points-redemption math, drawing dates, compliance notes, and mainland China Instant-Win-only rules. Use when the user asks about Total Prize Drop or wants daily entries handled."
 license: MIT
 metadata:
   author: TigerKingLovesPython
