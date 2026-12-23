@@ -40,19 +40,23 @@ def maintain(today):
         line = lines[i]
         if line.startswith("| Promotion |") and i + 1 < len(lines) and is_separator(lines[i + 1]):
             header, sep = line, lines[i + 1]
+            header_cells = split_row(header)
+            ncols = len(header_cells)
+            ends_idx = header_cells.index("Ends")
+            name_idx = header_cells.index("Promotion")
             rows, i = [], i + 2
             while i < len(lines) and lines[i].startswith("|"):
                 cells = split_row(lines[i])
-                if len(cells) != 8:
-                    sys.exit(f"Malformed row (expected 8 columns): {lines[i]}")
-                m = DATE_RE.search(cells[2])
+                if len(cells) != ncols:
+                    sys.exit(f"Malformed row (expected {ncols} columns): {lines[i]}")
+                m = DATE_RE.search(cells[ends_idx])
                 if not m:
                     sys.exit(f"No Ends date in row: {lines[i]}")
                 ends = date.fromisoformat(m.group())
                 if ends < today:
-                    removed.append(cells[0])
+                    removed.append(cells[name_idx])
                 else:
-                    rows.append((ends, cells[0].lower(), lines[i]))
+                    rows.append((ends, cells[name_idx].lower(), lines[i]))
                 i += 1
             rows.sort()
             out += [header, sep] + [r[2] for r in rows]
