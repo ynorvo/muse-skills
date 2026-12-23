@@ -1,5 +1,5 @@
 name: microsoft_rewards_daily
 title: Microsoft Rewards Daily Tasks
-description: Run a Microsoft Rewards account's full daily earning pass on the web, Daily Set, Explore, punch cards, quizzes, claims and Bing search points verified against the Points breakdown, and report the result.
-category: Work and knowledge
+description: "Runs a Microsoft Rewards account's full daily web earning pass: Daily Set, Explore on Bing, punch cards, quizzes, ready-to-claim points, and Bing searches typed one at a time to fill the cap, verified against the Points breakdown, with a daily report. Use when the user wants Microsoft Rewards daily tasks or Bing search points done for them."
+category: Shopping
 include_in_prompt: true

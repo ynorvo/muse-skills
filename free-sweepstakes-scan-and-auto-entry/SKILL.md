@@ -1,6 +1,14 @@
+---
+name: free-sweepstakes-scan-and-auto-entry
+description: Scans for new free-to-enter US sweepstakes on a schedule, sorts them into automatable vs manual-only, and keeps scheduled entry jobs running for the automatable ones, with personal-information and free-only guardrails. Use when the user wants sweepstakes found and entered automatically on an ongoing basis.
+license: MIT
+metadata:
+  author: TigerKingLovesPython
+---
+
 # Free Sweepstakes Scan and Auto-Entry
 
-For running free sweepstakes on autopilot: periodically scan for new free-to-enter promotions, sort them into "Muse can enter these" and "manual only", and keep scheduled entry jobs running for the automatable ones. Pair with the Enter One-Off Sweepstakes skill for single entries and verification checks.
+For running free sweepstakes on autopilot: periodically scan for new free-to-enter promotions, sort them into "Muse can enter these" and "manual only", and keep scheduled entry jobs running for the automatable ones. For a single one-off entry, verify the official rules and entry limits by hand before entering.
 
 ## Set up with the user first — never assume
 

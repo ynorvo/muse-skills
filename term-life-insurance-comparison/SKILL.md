@@ -1,3 +1,11 @@
+---
+name: term-life-insurance-comparison
+description: Compares individual term life insurance across captive agents, brokers, no-exam online underwriting, and employer group term: coverage sized from the household, health class on every quote, riders stripped before comparing, and application gates that keep health answers, signing, and payment with the user. Use when the user is shopping for term life insurance.
+license: MIT
+metadata:
+  author: TigerKingLovesPython
+---
+
 # Term Life Insurance Comparison
 
 For comparing individual term life insurance across carriers and channels — captive agent, independent broker, online accelerated underwriting, and employer group term — on price for the same face amount and term, with the underwriting reality attached. Muse prepares the math and the questions; the user answers health questions, signs, and pays.

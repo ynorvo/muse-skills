@@ -1,3 +1,11 @@
+---
+name: home-auto-insurance-comparison
+description: Compares home, auto, and umbrella insurance bundles on equal coverage: baseline from current declarations pages, same target spec at every carrier, deductible variants with wind/hail scope in writing, annualized totals before ranking, and a no-gap switching checklist. Use when the user is shopping or renewing home or auto insurance.
+license: MIT
+metadata:
+  author: TigerKingLovesPython
+---
+
 # Home and Auto Insurance Comparison
 
 For shopping a home + auto bundle (plus umbrella) without getting fooled by a lower premium that quietly buys less coverage. Muse builds the comparison from the user's current declarations pages, runs or collects quotes carrier by carrier, and normalizes everything to the same coverage before ranking. The user makes every purchase, cancellation, and signature decision.
