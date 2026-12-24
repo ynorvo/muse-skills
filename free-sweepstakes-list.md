@@ -6,7 +6,7 @@ Want your Muse to enter these for you automatically? Install the [Free Sweepstak
 
 New to Muse? You are welcome to use my invite code **2AFUZP** — enter it in Settings within 48 hours of joining to get 1B tokens. Entirely voluntary.
 
-Last updated: 2026-12-23. Always check the official rules for eligibility, entry limits, and exact end times before entering. Only free entry paths are listed; anything requiring a purchase or a fee is excluded.
+Last updated: 2026-12-24. Always check the official rules for eligibility, entry limits, and exact end times before entering. Only free entry paths are listed; anything requiring a purchase or a fee is excluded.
 
 Column notes: **Where** = where you actually play/enter (Web, App, In-store, Mail, Email). **Browser** = which browser Muse should use: "Cloud OK" = Muse's cloud browser works; "Local browser" = use your own computer/phone browser (site blocks cloud IPs, or you must already be logged in there). **Account required** = you must be logged into an account to enter. **New account** = entry requires registering a new account for this promotion ("If none" means only if you don't already have that brand's free account).
 
@@ -14,7 +14,6 @@ Column notes: **Where** = where you actually play/enter (Web, App, In-store, Mai
 
 | Promotion | Prize | Ends | Where | Browser | How to enter | Account required | New account | Rules |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [REP Fitness 12 Days of Liftmas](https://repfitness.com/pages/12-days-of-liftmas) | Daily gear prizes, $3,500 gift card grand prize | 2026-12-23 | Web | Local browser (Cloudflare blocks cloud) | Daily, email only, each prize separately | No | No | — |
 | [Game Show Network 25 Days of Christmas](https://www.gameshownetwork.com/25daysofchristmas) | $25–$100 gift cards | 2026-12-25 | Web | Cloud OK | Daily wheel spin after form | No | No | [Rules](https://www.gameshownetwork.com/25-days-of-christmas-official-rules) |
 | [JSX 12 Days of Winter](https://linktr.ee/flyjsx) | Daily travel prizes; Day 12: Cabo flights for two + 6 nights at Nobu Los Cabos ($5,000) | 2026-12-27 | Web | Cloud OK | Entry link changes daily — use the current day's link in JSX's Instagram bio (linktr.ee/flyjsx). One entry per 3-day period; an entry counts for every period open at that time, so entering Dec 21 and Dec 24 covers the remaining rounds | No | No | — |
 | [Coca-Cola Holiday Sweepstakes](https://www.coca-cola.com/us/en/offerings/holiday-sweeps) | Alaska trip for two, instant prizes | 2027-01-03 | Web | Local browser (logged in) | Log in, spin the wheel daily | Yes | If none | [Rules](https://www.coca-cola.com/us/en/legal/coca-cola-holiday-sweepstakes) |
@@ -42,7 +41,6 @@ These are free to enter, but each asks something extra of you. Read the trade-of
 
 | Promotion | Prize | Ends | Where | Browser | How to enter | Account required | New account | Rules |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Hidden Valley Ranch Holiday Dinner Game](https://www.hiddenvalley.com/holiday-dinner-game/) | 40 × $500 grocery gift cards | 2026-12-23 | Web | Cloud OK | Rules prohibit automating entry and require marketing consent — play manually only. Find the recipes in the photo, then register; one prize play per day (resets noon PT, ends 11:59 a.m. PT Dec 23) | No | No | [Rules](https://secure.cataboom.com/remote/hvr-holiday-seek-find-game/assets/docs/rules.pdf) |
 | [Smoothie King Healthy Habits](https://games.partech.com/direct/healthy-habit-holiday-amoe-step-1) | $25,000 cash | 2026-12-26 | Web + Mail | Cloud OK | Free entry requires mailing a postcard (postmark by 12/28); most instant prizes are $2 rewards. Free entry: online form, then mail a postcard (postmark by 12/28); or scan rewards code with purchase | Yes | If none | [Rules](https://www.smoothieking.com/landing-pages/healthy-habits-giveaway-game-rules/) |
 | [Lay's Happy Holi-Lays](https://happyholi-lays.com) | Le Creuset cookware, chip bowls, sweaters | 2026-12-27 | Web | Cloud OK | Rules explicitly void AI/script/bot entries — play manually only. Register, request a free code by email, enter code to play daily (or scan a qualifying bag) | Yes | Yes | [Rules](https://www.happyholi-lays.com/rules/) |
 | [19 Crimes Holiday Heist](https://www.19crimes.com/holiday) | 20 × $200 Visa virtual cards | 2026-12-31 | Web | Cloud OK | Rules prohibit automated entry — play manually only. Complete the registration form daily for one instant-win play | No | No | [Rules](https://www.sweeppromo.com/fbsweeps/pages/19CrimesHolidayHeistInstantWinPromotion/rules) |
