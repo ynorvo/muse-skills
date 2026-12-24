@@ -8,6 +8,8 @@ A collection of Muse skills shared by TigerKingLovesPython. Each skill is a self
 
 **[Freebies](freebies/)** and **[Money Makers](money-makers/)** — current retail freebies (net $0) and money-maker deals (coupons + rebates exceed what you pay), curated from my deals board, updated every Tuesday, Thursday, and Saturday. Amounts are tax excluded — you may still pay the sales tax.
 
+**[Deals](deals/)** — short-lived hot deals that fit neither list above: price glitches and stacking promotions with the method, the deadline, and the math. Currently: Costco.com pharmacy supplements, buy 5 save $60 via Safari web checkout (glitch, YMMV, promotion ends 2026-12-27).
+
 **[Bank & Credit Card Bonuses](bank-bonuses/)** — current US bank account and credit card sign-up bonuses (Chase, BofA, SoFi, Ink, Sapphire, and more) plus what existing customers earn for referring friends, with the direct-deposit, fee, and tax fine print that decides whether a bonus is actually worth it.
 
 ## Skills

@@ -6,6 +6,8 @@ TigerKingLovesPython 的 Muse 技能（skills）合集。每个技能都是自�
 
 **[Freebies 零售免费品](freebies/)** 和 **[Money Makers 倒赚钱](money-makers/)**——当前零售免费品（净 $0）和倒赚钱 deal（券+返现超过实付），从我的羊毛党看板精选，每周二、周四、周六更新。金额为税前口径，可能还要付销售税。
 
+**[Deals 热门短命 deal](deals/)**——装不进上面两个表的限时 deal：价格 bug、优惠叠加，附方法、截止时间和算账。当前一条：Costco.com 保健品买 5 减 $60，Safari 网页结账触发（bug 价，YMMV，促销 2026-12-27 结束）。
+
 **[Bank & Credit Card Bonuses 银行/信用卡开户优惠](bank-bonuses/)**——当前美国银行账户与信用卡开户奖励（Chase、BofA、SoFi、Ink、Sapphire 等），以及老用户 refer 朋友能拿多少，附 direct deposit 定义、月费、税务这些决定奖励值不值得拿的细则。
 
 ## 技能列表
