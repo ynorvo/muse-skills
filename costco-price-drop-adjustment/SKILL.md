@@ -1,6 +1,6 @@
 ---
 name: costco-price-drop-adjustment
-description: "Watches recent Costco purchases for a price drop inside the 30-day price-adjustment window and prepares the claim: same-channel price checks, promotion end dates, online form or warehouse returns-counter packet, and refund tracking. Use when the user buys at Costco and wants the difference back if the price drops."
+description: "Watches recent Costco purchases for a price drop inside the 30-day price-adjustment window and prepares the claim: same-channel price checks, promotion end dates, online form or warehouse returns-counter packet, refund tracking, and Fetch/Ibotta receipt-upload reminders. Use when the user buys at Costco and wants the difference back if the price drops."
 license: MIT
 metadata:
   author: TigerKingLovesPython
@@ -47,6 +47,15 @@ Verified against Costco's official customer-service article "Requesting a Price 
 - Keep a ledger line per claim: item, purchase date, prices, difference claimed, channel, submission date, status (prepared / submitted / approved / credited / denied with reason), and the date the credit actually appeared.
 - Follow up once the credit window passes. A claim is done when the money is seen, not when the form is submitted.
 - Report a running total recovered. It is the number that tells the user whether the watching is worth it.
+
+## Remind about receipt-rebate apps
+
+The same receipt that starts the price watch is worth points elsewhere, on much shorter clocks. Ask at setup whether the user uses Fetch, Ibotta, or both, and record it; remind only for the ones they use.
+
+- **Fetch:** paper receipts must be snapped within 14 days of purchase (store name, date, and total readable); every accepted receipt earns at least 25 points, brand offers pay more and are account-targeted, so never promise a points amount. Online orders go through eReceipt (connected email/retailer account) within 30 days of delivery or pickup. Points expire after 90 days of inactivity.
+- **Ibotta:** in-store receipt offers have a 7-day limit from the minute of purchase — day 8 is marked Too Old. It must be the printed paper receipt (digital receipts do not count for in-store offers), offers must be added to Your list before submitting the receipt photos, and the app may ask for product barcode scans, so uploading while the products are still at hand matters. Cash back typically lands within 72 hours; keep the paper receipt until it does.
+- **Reminder rhythm:** when a purchase enters the ledger, remind the user the same day to upload to both apps they use. If they have not confirmed, remind once more before the Ibotta 7-day deadline, and once before the Fetch 14-day deadline. Stop after they confirm or the deadline passes; log which receipts were uploaded where.
+- Muse reminds and tracks; uploading happens in the user's own apps. Never submit a receipt to Fetch or Ibotta on the user's behalf, and never reuse someone else's receipt — both programs allow only the user's own purchases, one submission per receipt.
 
 ## Guardrails
 
