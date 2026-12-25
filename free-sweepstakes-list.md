@@ -6,7 +6,7 @@ Want your Muse to enter these for you automatically? Install the [Free Sweepstak
 
 New to Muse? You are welcome to use my invite code **2AFUZP** — enter it in Settings within 48 hours of joining to get 1B tokens. Entirely voluntary.
 
-Last updated: 2026-12-24. Always check the official rules for eligibility, entry limits, and exact end times before entering. Only free entry paths are listed; anything requiring a purchase or a fee is excluded.
+Last updated: 2026-12-25. Always check the official rules for eligibility, entry limits, and exact end times before entering. Only free entry paths are listed; anything requiring a purchase or a fee is excluded.
 
 Column notes: **Where** = where you actually play/enter (Web, App, In-store, Mail, Email). **Browser** = which browser Muse should use: "Cloud OK" = Muse's cloud browser works; "Local browser" = use your own computer/phone browser (site blocks cloud IPs, or you must already be logged in there). **Account required** = you must be logged into an account to enter. **New account** = entry requires registering a new account for this promotion ("If none" means only if you don't already have that brand's free account).
 
@@ -27,7 +27,6 @@ Column notes: **Where** = where you actually play/enter (Web, App, In-store, Mai
 
 | Promotion | Prize | Ends | Where | Browser | How to enter | Account required | New account | Rules |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Slickdeals 12 Days of Giveaways](https://slickdeals.net/giveaway/) | Daily prizes, $3,000 finale | 2026-12-24 | App / Web | Local browser / app | Log in, enter each daily draw; entering in the app doubles your entries | Yes | If none | — |
 | [Habit Burger Free Habit for a Year](https://www.habitburger.com/) | $20/week for 52 weeks, 60 winners | 2026-12-29 | App | App | Redeem each week's MyHabit offer, or mail a free entry weekly | Yes | If none | [Rules](http://habitburger.com/holiday-sweepstakes-terms) |
 | [Burger King Snoopy's Holiday Hangout](https://www.bk.com/campaigns/holidayhangout) | Free food and Crowns | 2026-12-31 | Web / App | Local browser / app | Log in to Royal Perks in app/site, play daily | Yes | If none | — |
 | [Circle K 31 Days](https://www.circlek.com/contests-and-games) | $25,000 grand prize, instant prizes | 2026-12-31 | App | App | Daily scratch in the Circle K app, or daily online form for grand-prize entry only | Yes (app) | If none | — |
@@ -54,7 +53,6 @@ These are free to enter, but each asks something extra of you. Read the trade-of
 
 | Promotion | Prize | Ends | Where | Browser | How to enter | Account required | New account | Rules |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Michaels Countdown to Craftsmas](https://www.michaels.com/) | $100 gift cards, $10,000 cash | 2026-12-24 | In-store | — | Ask a store associate for a free calendar, open the Black Friday door (limit one calendar per person for the whole promotion) | No | No | [Rules](https://www.michaels.com/lp/holiday-challenge-terms-conditions) |
 | [Straight Up Digital Christmas Giveaway](https://straight-up-digital.com/giveaway/) | 90 lifetime software licenses | 2026-12-26 | Web | Cloud OK | Web form, then click the confirmation email link | No | No | — |
 | [Alaska Airlines Skyfari](https://zoo.sandiegozoo.org/alaska-airlines-2026-sweepstakes) | 50,000 Atmos Rewards points | 2026-12-31 | Web | Cloud OK | Web form, max three entries per person for the whole promotion (December is the last monthly drawing; winner needs an Atmos account) | No | No | [Rules](https://zoo.sandiegozoo.org/alaska-airlines-skyfari-now-boarding-sweepstakes-terms) |
 | [Intuit QuickBooks Free for All](https://www.qbfreeforall.com/) | Trip for two or $1,000 cash | 2026-12-31 | Web | Cloud OK | Must open a new QuickBooks Free account; anyone with an account before 2026-12-01 cannot win; one entry per person for the whole promotion. Enter email, then open a new QuickBooks Free account with the same email | Yes | Yes | — |
