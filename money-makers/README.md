@@ -2,7 +2,7 @@
 
 Retail deals where coupons + rebates + rewards exceed what you pay, curated from my deals board. All amounts below are **tax excluded**: rebates and coupons cover the shelf price, but sales tax is usually not refunded — so even a "free" or money-maker deal can still cost you the tax on what you buy.
 
-Last updated: 2026-12-22.
+Last updated: 2026-12-24.
 
 **Read before buying:** prices, clearance stock, and coupon amounts vary by store and account — verify every coupon/offer in your own app and your store's price before checkout. Tax is usually not covered, and store rewards (ExtraBucks, Walgreens Cash) only count if you will actually spend them. Deals end when coupons/offers disappear, sometimes before the listed date.
 
