@@ -6,7 +6,7 @@ Want your Muse to enter these for you automatically? Install the [Free Sweepstak
 
 New to Muse? You are welcome to use my invite code **2AFUZP** — enter it in Settings within 48 hours of joining to get 1B tokens. Entirely voluntary.
 
-Last updated: 2026-12-27. Always check the official rules for eligibility, entry limits, and exact end times before entering. Only free entry paths are listed; anything requiring a purchase or a fee is excluded.
+Last updated: 2026-12-28. Always check the official rules for eligibility, entry limits, and exact end times before entering. Only free entry paths are listed; anything requiring a purchase or a fee is excluded.
 
 Column notes: **Where** = where you actually play/enter (Web, App, In-store, Mail, Email). **Browser** = which browser Muse should use: "Cloud OK" = Muse's cloud browser works; "Local browser" = use your own computer/phone browser (site blocks cloud IPs, or you must already be logged in there). **Account required** = you must be logged into an account to enter. **New account** = entry requires registering a new account for this promotion ("If none" means only if you don't already have that brand's free account).
 
@@ -14,7 +14,6 @@ Column notes: **Where** = where you actually play/enter (Web, App, In-store, Mai
 
 | Promotion | Prize | Ends | Where | Browser | How to enter | Account required | New account | Rules |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [JSX 12 Days of Winter](https://linktr.ee/flyjsx) | Daily travel prizes; Day 12: Cabo flights for two + 6 nights at Nobu Los Cabos ($5,000) | 2026-12-27 | Web | Cloud OK | Entry link changes daily — use the current day's link in JSX's Instagram bio (linktr.ee/flyjsx). One entry per 3-day period; an entry counts for every period open at that time, so entering Dec 21 and Dec 24 covers the remaining rounds | No | No | — |
 | [Burger King Snoopy's Holiday Hangout](https://www.bk.com/campaigns/holidayhangout) | Free food and Crowns | 2026-12-31 | Web / App | Local browser (logged in) | Log in to Royal Perks in app/site, play daily | Yes | If none | — |
 | [Coca-Cola Holiday Sweepstakes](https://www.coca-cola.com/us/en/offerings/holiday-sweeps) | Alaska trip for two, instant prizes | 2027-01-03 | Web | Local browser (logged in) | Log in, spin the wheel daily | Yes | If none | [Rules](https://www.coca-cola.com/us/en/legal/coca-cola-holiday-sweepstakes) |
 | [ECS Tuning & Turner Motorsport Holiday](https://spintowin.ecstuning.com/) | $10,000 store credit or $5,000 cash | 2027-01-04 | Web | Local browser (logged in) | Register and play daily on both sites | Yes | Yes | [Rules](https://spintowin.ecstuning.com/rules/) |
@@ -39,7 +38,6 @@ These are free to enter, but each asks something extra of you. Read the trade-of
 
 | Promotion | Prize | Ends | Where | Browser | How to enter | Account required | New account | Rules |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Lay's Happy Holi-Lays](https://happyholi-lays.com) | Le Creuset cookware, chip bowls, sweaters | 2026-12-27 | Web | Cloud OK | Rules explicitly void AI/script/bot entries — play manually only. Register, request a free code by email, enter code to play daily (or scan a qualifying bag) | Yes | Yes | [Rules](https://www.happyholi-lays.com/rules/) |
 | [19 Crimes Holiday Heist](https://www.19crimes.com/holiday) | 20 × $200 Visa virtual cards | 2026-12-31 | Web | Cloud OK | Rules prohibit automated entry — play manually only. Complete the registration form daily for one instant-win play | No | No | [Rules](https://www.sweeppromo.com/fbsweeps/pages/19CrimesHolidayHeistInstantWinPromotion/rules) |
 | [76 / Phillips 66 / Conoco Feedback Giveaway](https://www.76feedback.com) | 100 × $10 gas gift cards + monthly $100 drawings | 2026-12-31 | Web + Mail | — | Free play requires a station-visit survey first (or postal-mail AMOE in the rules) — only worth it if you already stopped at a 76/Phillips 66/Conoco. Licensed drivers, age of majority; 1 play/day, max 15 total | No | No | — |
 | [American Eagle Wrapped in Wins](https://www.wrappedinwinssweeps.com/) | $25–$100 gift cards, $20,000 cash | 2026-12-31 | Web + Mail | Cloud OK | Instant-win play does not enter the $20,000 cash drawing — that needs mail-in, card purchase, or mobile wallet. Register, play instant-win daily; cash drawing via mail-in, card purchase, or mobile wallet (max 15) | Yes | Yes | [Rules](https://synchrony.promo.eprize.com/wrappedinwinssweeps/public/fulfillment/rules.pdf) |
