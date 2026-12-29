@@ -6,7 +6,7 @@ Want your Muse to enter these for you automatically? Install the [Free Sweepstak
 
 New to Muse? You are welcome to use my invite code **2AFUZP** — enter it in Settings within 48 hours of joining to get 1B tokens. Entirely voluntary.
 
-Last updated: 2026-12-28. Always check the official rules for eligibility, entry limits, and exact end times before entering. Only free entry paths are listed; anything requiring a purchase or a fee is excluded.
+Last updated: 2026-12-29. Always check the official rules for eligibility, entry limits, and exact end times before entering. Only free entry paths are listed; anything requiring a purchase or a fee is excluded.
 
 Column notes: **Where** = where you actually play/enter (Web, App, In-store, Mail, Email). **Browser** = which browser Muse should use: "Cloud OK" = Muse's cloud browser works; "Local browser" = use your own computer/phone browser (site blocks cloud IPs, or you must already be logged in there). **Account required** = you must be logged into an account to enter. **New account** = entry requires registering a new account for this promotion ("If none" means only if you don't already have that brand's free account).
 
