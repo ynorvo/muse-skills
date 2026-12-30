@@ -8,6 +8,10 @@ TigerKingLovesPython 的 Muse 技能（skills）合集。每个技能都是自�
 
 **[Deals 热门短命 deal](deals.md)**——装不进上面两个表的限时 deal：价格 bug、优惠叠加，附方法、截止时间和算账。当前一条：Costco.com 保健品买 5 减 $60，Safari 网页结账触发（bug 价，YMMV，促销 2026-12-27 结束）。
 
+**[Birthday Freebies 生日免费品](birthday-freebies.md)**——美国主要连锁的生日免费吃喝和礼品，按官方会员页核实，附注册提前量（多数要生日前先注册）。
+
+**[Student Discounts 学生优惠](student-discounts.md)**——美国学生的免费和折扣 offer：AI 与开发工具、软件、流媒体、购物、出行、学生银行账户和信用卡，每条注明验证方式。
+
 **[Bank & Credit Card Bonuses 银行/信用卡开户优惠](bank-bonuses.md)**——当前美国银行账户与信用卡开户奖励（Chase、BofA、SoFi、Ink、Sapphire 等），以及老用户 refer 朋友能拿多少，附 direct deposit 定义、月费、税务这些决定奖励值不值得拿的细则。
 
 ## 技能列表

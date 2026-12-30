@@ -10,6 +10,10 @@ A collection of Muse skills shared by TigerKingLovesPython. Each skill is a self
 
 **[Deals](deals.md)** — short-lived hot deals that fit neither list above: price glitches and stacking promotions with the method, the deadline, and the math. Currently: Costco.com pharmacy supplements, buy 5 save $60 via Safari web checkout (glitch, YMMV, promotion ends 2026-12-27).
 
+**[Birthday Freebies](birthday-freebies.md)** — free birthday food, drinks, and gifts from major US chains, verified against official rewards pages, with signup lead times (most require registering before your birthday).
+
+**[Student Discounts](student-discounts.md)** — free and discounted offers for US students: AI and developer tools, software, streaming, shopping, travel, student bank accounts and cards, with verification method for each.
+
 **[Bank & Credit Card Bonuses](bank-bonuses.md)** — current US bank account and credit card sign-up bonuses (Chase, BofA, SoFi, Ink, Sapphire, and more) plus what existing customers earn for referring friends, with the direct-deposit, fee, and tax fine print that decides whether a bonus is actually worth it.
 
 ## Skills
