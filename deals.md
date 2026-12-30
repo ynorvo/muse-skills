@@ -2,15 +2,15 @@
 
 Time-sensitive deals that do not fit [Freebies](freebies.md) (net $0) or [Money Makers](money-makers.md) (coupons + rebates exceed what you pay): price glitches, stacking promotions, and limited-window offers. All amounts are **tax excluded** unless stated — sales tax is added at checkout. Deals here can die at any moment; always verify the final price in your own cart before paying.
 
-Last updated: 2026-12-24.
+Last updated: 2026-12-30.
 
 ## Costco.com — Pharmacy supplements, buy 5 save $60 (price glitch, YMMV)
 
-**Ends: 2026-12-27** (the underlying promotion's last day; the glitch itself can be fixed at any time). **Last verified working: 2026-12-24, ~02:30 ET**, in Safari on iPhone, including a mixed basket. Two orders placed 2026-12-23 evening were confirmed at the glitch price.
+**Ends: 2027-02-14** (current promotion round, 2026-12-28 through 2027-02-14; the glitch itself can be fixed at any time). **Last verified working: 2026-12-30** — re-tested after the previous round ended 2026-12-27 and the Safari −$60 still applies in the new round. Earlier verification: 2026-12-24, ~02:30 ET, in Safari on iPhone, including a mixed basket; three orders placed 2026-12-23/24 shipped at the glitch price with the −$60 kept.
 
 ### What is happening
 
-Costco's **Pharmacy Buy More, Save More** promotion (online only, 2026-11-30 through 2026-12-27) gives **buy 3 qualifying pharmacy items, save $10; buy 5 or more, save $30**. Terms say limit 2 discounts per membership.
+Costco's **Pharmacy Buy More, Save More** promotion (online only; current round 2026-12-28 through 2027-02-14, following the 2026-11-30 through 2026-12-27 round — qualifying items rotate between rounds, so check the badge on each product page) gives **buy 3 qualifying pharmacy items, save $10; buy 5 or more, save $30**. Terms say limit 2 discounts per membership.
 
 In **Safari web checkout**, the buy-5 discount is being counted **twice**: −$60 instead of −$30, on top of any per-item manufacturer's savings. In the Costco app (and reportedly Chrome), checkout shows only the correct −$30. The same promotion therefore prices differently by channel — worth remembering for future Costco online promos: try both the app and the website before paying.
 
@@ -28,7 +28,7 @@ Notes: mixed baskets work — any 5 qualifying items in one order trigger the �
 
 ### Products to pick from
 
-Prices checked 2026-12-23/24. Formula for every row: **5 × (online price − manufacturer's savings) − $60 = pre-tax total**. Manufacturer's savings below run 2026-12-21 through 2027-01-18 unless noted. Stock changes fast — one item already sold out online.
+Prices checked 2026-12-23/24 — recheck before ordering, prices and qualifying items rotate. Formula for every row: **5 × (online price − manufacturer's savings) − $60 = pre-tax total**. Manufacturer's savings below run 2026-12-21 through 2027-01-18 unless noted. Stock changes fast — one item already sold out online.
 
 | Product | Item # | Online price | Mfr. savings | 5-pack pre-tax | Per bottle | Notes |
 | --- | ---: | ---: | ---: | ---: | ---: | --- |
