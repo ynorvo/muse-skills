@@ -6,7 +6,7 @@ Want your Muse to enter these for you automatically? Install the [Free Sweepstak
 
 New to Muse? You are welcome to use my invite code **2AFUZP** — enter it in Settings within 48 hours of joining to get 1B tokens. Entirely voluntary.
 
-Last updated: 2026-12-29. Always check the official rules for eligibility, entry limits, and exact end times before entering. Only free entry paths are listed; anything requiring a purchase or a fee is excluded.
+Last updated: 2026-12-30. Always check the official rules for eligibility, entry limits, and exact end times before entering. Only free entry paths are listed; anything requiring a purchase or a fee is excluded.
 
 Column notes: **Where** = where you actually play/enter (Web, App, In-store, Mail, Email). **Browser** = which browser Muse should use: "Cloud OK" = Muse's cloud browser works; "Local browser" = use your own computer/phone browser (site blocks cloud IPs, or you must already be logged in there). **Account required** = you must be logged into an account to enter. **New account** = entry requires registering a new account for this promotion ("If none" means only if you don't already have that brand's free account).
 
@@ -26,7 +26,6 @@ Column notes: **Where** = where you actually play/enter (Web, App, In-store, Mai
 
 | Promotion | Prize | Ends | Where | Browser | How to enter | Account required | New account | Rules |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Habit Burger Free Habit for a Year](https://www.habitburger.com/) | $20/week for 52 weeks, 60 winners | 2026-12-29 | App | App | Redeem each week's MyHabit offer, or mail a free entry weekly | Yes | If none | [Rules](http://habitburger.com/holiday-sweepstakes-terms) |
 | [Circle K 31 Days](https://www.circlek.com/contests-and-games) | $25,000 grand prize, instant prizes | 2026-12-31 | App | App | Daily scratch in the Circle K app, or daily online form for grand-prize entry only | Yes (app) | If none | — |
 | [Royal Caribbean Adventure Calendar](https://www.instagram.com/royalcaribbean) | 17 cruises for two across 12 daily posts | 2026-12-31 | Web | Local browser (logged in) | Follow @RoyalCaribbean and comment #RoyalCaribbeanGiveaway on each post (Instagram also tag an adult); once per post per platform, all posts close Dec 31 | Yes | If none | [Rules](https://eprize-content.s3.us-east-1.amazonaws.com/royalcaribbean/264065/rules.html) |
 | [Starbucks Uncap, Scan & Win](https://uncapstars.starbucks.com) | A year of Starbucks | 2026-12-31 | Web | Local browser (logged in) | Log in, play once daily | Yes | If none | — |
