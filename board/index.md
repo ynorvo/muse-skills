@@ -20,29 +20,33 @@ title: Deals Board
 
 <script>
 const I18N={
- en:{title:'Deals Board',intro:'Search verified US deals, freebies and sweepstakes. Filter by tag. Updated Tue/Thu/Sat; amounts tax excluded.',search:'Search…',all:'All',ends:'Ends',star:'Star the GitHub repo if this saves you money'},
- zh:{title:'羊毛党看板',intro:'搜索已核实的美国优惠、免费活动和抽奖，按标签过滤。每周二/四/六更新，金额不含税。',search:'搜索…',all:'全部',ends:'截止',star:'如果帮你省了钱，给 GitHub 仓库点个 star'},
- es:{title:'Tablero de ofertas',intro:'Busca ofertas, regalos y sorteos verificados en EE. UU. Filtra por etiqueta. Actualizado mar/jue/sáb; precios sin impuestos.',search:'Buscar…',all:'Todo',ends:'Vence',star:'Dale una estrella al repositorio si te ahorra dinero'}};
-let lang='en',activeTag='';
-let ITEMS=[];let cats=[];Promise.all([0,1,2].map(n=>fetch('items'+n+'.json').then(r=>r.json()))).then(parts=>{ITEMS=parts.flat();cats=[...new Set(ITEMS.map(i=>i.cat_en))];setLang(lang)});
-function catLabel(c){const it=ITEMS.find(i=>i.cat_en===c);return lang==='zh'?it.cat_zh:lang==='es'?it.cat_es:it.cat_en}
+ en:{title:'Deals Board',intro:'Search verified US deals, freebies and sweepstakes. Filter by tag. Updated Tue/Thu/Sat; amounts tax excluded.',search:'Search…',all:'All',ends:'Ends',star:'Star the GitHub repo if this saves you money',err:'Could not load deals. Please reload the page.'},
+ zh:{title:'羊毛党看板',intro:'搜索已核实的美国优惠、免费活动和抽奖，按标签过滤。每周二/四/六更新，金额不含税。',search:'搜索…',all:'全部',ends:'截止',star:'如果帮你省了钱，给 GitHub 仓库点个 star',err:'优惠加载失败，请刷新页面重试。'},
+ es:{title:'Tablero de ofertas',intro:'Busca ofertas, regalos y sorteos verificados en EE. UU. Filtra por etiqueta. Actualizado mar/jue/sáb; precios sin impuestos.',search:'Buscar…',all:'Todo',ends:'Vence',star:'Dale una estrella al repositorio si te ahorra dinero',err:'No se pudieron cargar las ofertas. Recarga la página.'}};
+let lang='en',activeTag='',loadError=false;
+let ITEMS=[];let cats=[];
+function esc(v){return String(v==null?'':v).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]))}
+Promise.all([0,1,2].map(n=>fetch('items'+n+'.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}))).then(parts=>{ITEMS=parts.flat();cats=[...new Set(ITEMS.map(i=>i.cat_en))];setLang(lang)}).catch(()=>{loadError=true;setLang(lang)});
+function catLabel(c){const it=ITEMS.find(i=>i.cat_en===c);return it?(lang==='zh'?it.cat_zh:lang==='es'?it.cat_es:it.cat_en):c}
 function setLang(l){lang=l;document.getElementById('title').textContent=I18N[l].title;document.getElementById('intro').textContent=I18N[l].intro;document.getElementById('q').placeholder=I18N[l].search;document.getElementById('star').textContent=I18N[l].star;render()}
 function chip(label,val){const b=document.createElement('button');b.textContent=label;b.style.cssText='padding:6px 14px;border-radius:999px;border:1px solid #999;background:'+(activeTag===val?'#2563eb':'transparent')+';color:'+(activeTag===val?'#fff':'inherit');b.onclick=()=>{activeTag=val;render()};return b}
 function render(){
   const tagsEl=document.getElementById('tags');tagsEl.innerHTML='';
+  const listEl=document.getElementById('list');
+  if(loadError){document.getElementById('count').textContent='';listEl.innerHTML='<p style="color:#b00020">'+esc(I18N[lang].err)+'</p>';return}
   tagsEl.appendChild(chip(I18N[lang].all,''));
   cats.forEach(c=>tagsEl.appendChild(chip(catLabel(c),c)));
   const q=document.getElementById('q').value.toLowerCase();
   const rows=ITEMS.filter(i=>(!activeTag||i.cat_en===activeTag)&&(!q||(i.title+' '+i.title_zh+' '+i.title_es+' '+i.desc+' '+i.desc_zh+' '+i.desc_es).toLowerCase().includes(q)))
-    .sort((a,b)=>(a.ends||'9999').localeCompare(b.ends||'9999'));
+    .sort((a,b)=>(a.ends?0:1)-(b.ends?0:1)||(a.ends||'').localeCompare(b.ends||''));
   document.getElementById('count').textContent=rows.length+' / '+ITEMS.length;
-  document.getElementById('list').innerHTML=rows.map(i=>{
+  listEl.innerHTML=rows.map(i=>{
     const t=lang==='zh'?i.title_zh:lang==='es'?i.title_es:i.title;
     const d=lang==='zh'?i.desc_zh:lang==='es'?i.desc_es:i.desc;
     return '<div style="border:1px solid #ddd;border-radius:12px;padding:12px 16px;margin-bottom:10px">'+
-    '<div style="font-size:12px;color:#2563eb">'+catLabel(i.cat_en)+(i.ends?' · '+I18N[lang].ends+': '+i.ends:'')+'</div>'+
-    '<a href="'+i.link+'" style="font-size:17px;font-weight:600;text-decoration:none">'+t+'</a>'+
-    (d?'<div style="color:#555;margin-top:4px">'+d+'</div>':'')+'</div>'}).join('');
+    '<div style="font-size:12px;color:#2563eb">'+esc(catLabel(i.cat_en))+(i.ends?' · '+esc(I18N[lang].ends)+': '+esc(i.ends):'')+'</div>'+
+    '<a href="'+esc(i.link)+'" style="font-size:17px;font-weight:600;text-decoration:none">'+esc(t)+'</a>'+
+    (d?'<div style="color:#555;margin-top:4px">'+esc(d)+'</div>':'')+'</div>'}).join('');
 }
 document.getElementById('q').addEventListener('input',render);
 setLang('en');
