@@ -71,6 +71,19 @@ New to Muse? You are welcome to use my invite code **2AFUZP** — enter it in Se
 - [ ] **Gym and fitness benefits [Dec 31 for many plans]** — some health plans and employers reimburse gym fees or offer fitness credits that reset Jan 1; submit December receipts before the claims deadline. Students: check seasonal passes (e.g., Planet Fitness High School Summer Pass) in [student-discounts.md](student-discounts.md).
 - [ ] **Software renewals [Printed date]** — antivirus, VPN, password manager, and cloud-storage plans bought on Black Friday deals often auto-renew at full price a year later; turn off auto-renew now and re-buy on the next sale.
 
+## Can wait until March (or April) — don't rush these in December
+
+Plenty of "year-end" deadlines actually land in the first quarter. If December is packed, these can safely slide:
+
+- [ ] **FSA grace period [Mar 15]** — if your employer's plan chose the grace period instead of carryover, you can keep *spending* last year's FSA money on new expenses through **March 15**, and claim submission usually runs a few weeks longer (check your administrator's run-out deadline, often Apr 30). If your plan chose carryover instead, up to **$680** (2026→2027) rolls over automatically and anything above that was already lost on Dec 31 — know which one your plan has before assuming March is safe.
+- [ ] **FSA/HRA claim run-out [Mar–Apr]** — even without a grace period, expenses incurred by Dec 31 can usually be *submitted* for reimbursement until the run-out deadline (commonly Mar 31 or Apr 30). Dig up December receipts in January, not on New Year's Eve.
+- [ ] **HSA and IRA contributions for last year [Apr 15]** — both can be funded for the prior tax year until the tax-filing deadline (Apr 15, 2027 for 2026). HSA 2026 limits: $4,400 self-only / $8,750 family; IRA 2026 limit: $7,500. Tell the custodian which tax year the contribution is for.
+- [ ] **REI Co-op Member Reward [late Feb]** — issued around Mar 1, expires late February the following year (the Mar 2026 reward expires Feb 27, 2027). A January/February purchase, not a December one.
+- [ ] **Rakuten quarterly payout [Feb 15]** — Q4 cash back pays out around Feb 15 (then May 15 / Aug 15 / Nov 15). Nothing to do in December except make sure your payout method is set and the balance clears the $5 minimum.
+- [ ] **Q1 rotating 5% categories [activate by Mar 14/31]** — Chase Freedom Flex and Discover Q1 categories can be activated in January; Freedom Flex activation is retroactive to Jan 1 if you activate by Mar 14, Discover is **not** retroactive, so activate Discover on Jan 1.
+- [ ] **Tax documents and filing [Jan–Apr]** — W-2s/1099s arrive late January; estimated-tax Q4 payment is due Jan 15. Nothing about filing itself needs December action beyond the Dec 31 items above (tax-loss harvesting, 401(k), donations).
+- [ ] **Library books, gift cards, bank points [no Dec 31 deadline]** — overdue library fees settle whenever you return the books; gift-card funds last at least 5 years federally; Chase/Amex/Citi points don't expire while the account is open. December "expires soon" emails about these are marketing, not deadlines.
+
 ## What does NOT expire Dec 31 (don't panic-spend)
 
 HSA balances · IRA/HSA contribution windows (April 15) · gift-card funds (5-year federal minimum) · Delta/United/Southwest/JetBlue/Alaska miles · Chase/Amex/Citi bank points while accounts are open · Sapphire travel/hotel credits and hotel free-night certificates (anniversary-based) · Costco Executive 2% certificate · Sam's Cash while a member · REI Member Reward (late February). If a December email says "expires soon," check which of the four deadline types it really is before spending.
