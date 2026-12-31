@@ -1,0 +1,3 @@
+# Sensitive paths always need the maintainer's own approval before merge.
+/.github/ @ynorvo
+/scripts/ @ynorvo

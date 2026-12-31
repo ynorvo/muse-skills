@@ -1,0 +1,20 @@
+# CodeRabbit: free AI review for this public repo.
+reviews:
+  profile: chill
+  request_changes_workflow: true
+  high_level_summary: true
+  auto_review:
+    enabled: true
+    drafts: false
+  path_instructions:
+    - path: "*.md"
+      instructions: >
+        This repo publishes US deal lists and Muse skills. Check dates are
+        not stale, links look real, table columns are consistent, and no
+        personal data (emails, account numbers, addresses) is included.
+        Referral links must be disclosed as referrals.
+    - path: "**/SKILL.md"
+      instructions: >
+        Check frontmatter name matches the folder and description is
+        double-quoted. Flag any instruction that would enter passwords,
+        SSN, or payment details, or bypass a site's stated rules.
