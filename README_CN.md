@@ -1,5 +1,7 @@
 # muse-skills
 
+🇺🇸 [English](README.md) · 🇨🇳 **中文** · 🇪🇸 [Español](README_ES.md)
+
 TigerKingLovesPython 的 Muse 技能（skills）合集。每个技能都是自包含的文件夹，拿走就能用，不用等任何目录站收录。
 
 **[免费抽奖清单](free-sweepstakes-list.md)**——当前可参加的美国免费抽奖活动，分「Muse 能替你自动报」和「只能手动」两类，每周二、周四、周六更新。Watch 本仓库，清单更新时第一时间收到通知。

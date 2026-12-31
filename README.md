@@ -2,7 +2,9 @@
 
 **Free sweepstakes, birthday freebies, cashback portals, bank bonuses & Muse skills for US deal hunters** — maintained by TigerKingLovesPython, lists verified against official pages and updated every **Tuesday, Thursday, and Saturday**.
 
-[中文版](README_CN.md) · ⭐ Star this repo if it saves you money · 👁 **Watch** it to get notified when the lists change
+🇺🇸 **English** · 🇨🇳 [中文](README_CN.md) · 🇪🇸 [Español](README_ES.md)
+
+⭐ Star this repo if it saves you money · 👁 **Watch** it to get notified when the lists change
 
 > **New this week (2026-12-30):** [Birthday Freebies](birthday-freebies.md) (34 chains) · [Student Discounts](student-discounts.md) (52 offers) · [Cashback Portals](cashback-portals.md) (32 portals, with referral bonuses) · [Year-End Benefits Checklist](year-end-benefits-checklist.md) · [free-trial-tracker](free-trial-tracker/) skill · Age column added to the sweepstakes list
 
