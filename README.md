@@ -1,24 +1,23 @@
 # muse-skills
 
-A collection of Muse skills shared by TigerKingLovesPython. Each skill is a self-contained folder — grab it and use it, no directory listing required.
+**Free sweepstakes, birthday freebies, cashback portals, bank bonuses & Muse skills for US deal hunters** — maintained by TigerKingLovesPython, lists verified against official pages and updated every **Tuesday, Thursday, and Saturday**.
 
-[中文版](README_CN.md)
+[中文版](README_CN.md) · ⭐ Star this repo if it saves you money · 👁 **Watch** it to get notified when the lists change
 
-**[Free Sweepstakes List](free-sweepstakes-list.md)** — current free-to-enter US sweepstakes, sorted into "Muse can enter these for you" and "manual only", updated every Tuesday, Thursday, and Saturday. Watch this repository to get notified when the list changes.
+> **New this week (2026-12-30):** [Birthday Freebies](birthday-freebies.md) (34 chains) · [Student Discounts](student-discounts.md) (52 offers) · [Cashback Portals](cashback-portals.md) (32 portals, with referral bonuses) · [Year-End Benefits Checklist](year-end-benefits-checklist.md) · [free-trial-tracker](free-trial-tracker/) skill · Age column added to the sweepstakes list
 
-**[Freebies](freebies.md)** and **[Money Makers](money-makers.md)** — current retail freebies (net $0) and money-maker deals (coupons + rebates exceed what you pay), curated from my deals board, updated every Tuesday, Thursday, and Saturday. Amounts are tax excluded — you may still pay the sales tax.
+## Lists
 
-**[Deals](deals.md)** — short-lived hot deals that fit neither list above: price glitches and stacking promotions with the method, the deadline, and the math. Currently: Costco.com pharmacy supplements, buy 5 save $60 via Safari web checkout (glitch, YMMV, promotion ends 2026-12-27).
-
-**[Birthday Freebies](birthday-freebies.md)** — free birthday food, drinks, and gifts from major US chains, verified against official rewards pages, with signup lead times (most require registering before your birthday).
-
-**[Student Discounts](student-discounts.md)** — free and discounted offers for US students: AI and developer tools, software, streaming, shopping, travel, student bank accounts and cards, with verification method for each.
-
-**[Cashback Portals](cashback-portals.md)** — US cashback portals compared: general portals, airline-mile portals, card-linked offers, and receipt/gas apps, with payout thresholds and stacking/tracking pitfalls.
-
-**[Year-End Benefits Checklist](year-end-benefits-checklist.md)** — use-it-or-lose-it checklist before December 31: FSA, card credits, points expiry, retail certificates — plus what does *not* expire, so you do not panic-spend.
-
-**[Bank & Credit Card Bonuses](bank-bonuses.md)** — current US bank account and credit card sign-up bonuses (Chase, BofA, SoFi, Ink, Sapphire, and more) plus what existing customers earn for referring friends, with the direct-deposit, fee, and tax fine print that decides whether a bonus is actually worth it.
+| List | What's inside | Updated |
+| --- | --- | --- |
+| [Free Sweepstakes List](free-sweepstakes-list.md) | Free-to-enter US sweepstakes & instant wins, sorted "Muse can enter" vs "manual only", with age limits | Tue/Thu/Sat |
+| [Freebies](freebies.md) · [Money Makers](money-makers.md) | Retail freebies (net $0) and deals where coupons + rebates exceed what you pay (tax excluded) | Tue/Thu/Sat |
+| [Deals](deals.md) | Short-lived hot deals: price glitches & stacking promos with method, deadline, and math. Now: Costco.com buy-5-save-$60 via Safari (ends 2027-02-14) | As found |
+| [Birthday Freebies](birthday-freebies.md) | 34 chains' free birthday food/drinks/gifts + signup lead times | 2026-12-30 |
+| [Student Discounts](student-discounts.md) | 52 free/discounted offers: AI tools, software, streaming, student banking | 2026-12-30 |
+| [Cashback Portals](cashback-portals.md) | 32 portals compared: payout thresholds, stacking & tracking pitfalls | 2026-12-30 |
+| [Year-End Benefits Checklist](year-end-benefits-checklist.md) | Use-it-or-lose-it before Dec 31 — and what can wait until March | 2026-12-30 |
+| [Bank & Credit Card Bonuses](bank-bonuses.md) | Sign-up bonuses + referral earnings, with DD/fee/tax fine print | Ongoing |
 
 ## Skills
 
