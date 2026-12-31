@@ -1,0 +1,5 @@
+name: free_trial_tracker
+title: Free Trial Tracker
+description: "Tracks free trials and discounted intro offers (Audible, streaming, Prime, Walmart+, software) so the user extracts the full value and cancels before auto-renew: offer intake, bonus-credit spend-by deadlines, content lock-in rules, T-7/T-2/day-before reminders, cancel-vs-keep math, and retention-offer checks. Use when the user starts a trial or intro offer and does not want to be charged the regular price by surprise."
+category: Shopping
+include_in_prompt: true

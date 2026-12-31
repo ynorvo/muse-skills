@@ -12,6 +12,10 @@ TigerKingLovesPython 的 Muse 技能（skills）合集。每个技能都是自�
 
 **[Student Discounts 学生优惠](student-discounts.md)**——美国学生的免费和折扣 offer：AI 与开发工具、软件、流媒体、购物、出行、学生银行账户和信用卡，每条注明验证方式。
 
+**[Cashback Portals 返现门户](cashback-portals.md)**——美国返现门户对比：通用门户、航空里程门户、卡 offer、小票/加油 App，附提现门槛和叠加/tracking 坑。
+
+**[Year-End Benefits Checklist 年底福利清单](year-end-benefits-checklist.md)**——12 月 31 日前 use it or lose it 清单：FSA、卡 credit、积分过期、零售券——以及哪些其实不过期，别慌着乱花。
+
 **[Bank & Credit Card Bonuses 银行/信用卡开户优惠](bank-bonuses.md)**——当前美国银行账户与信用卡开户奖励（Chase、BofA、SoFi、Ink、Sapphire 等），以及老用户 refer 朋友能拿多少，附 direct deposit 定义、月费、税务这些决定奖励值不值得拿的细则。
 
 ## 技能列表
@@ -23,6 +27,7 @@ TigerKingLovesPython 的 Muse 技能（skills）合集。每个技能都是自�
 | [free-sweepstakes-scan-and-auto-entry](free-sweepstakes-scan-and-auto-entry/) | 羊毛党 / 抽奖 | Free Sweepstakes Scan and Auto-Entry：让 Muse 定期扫描新的免费抽奖活动（默认每周三、周日，节奏可调），分成能自动报名的和只能手动的，能自动报的创建定时任务持续参加。个人信息先和用户确认才用；SSN 等敏感信息坚决不用；收费或必须消费的活动一律跳过；账号绑定的活动列出来由用户自己判断是否手动参加。不硬编码任何个人信息。 |
 | [steam-free-game-claim](steam-free-game-claim/) | 羊毛党 / 游戏 | Steam Free Game Claim：让 Muse 全程代领免费 Steam 游戏（或通过 Steam 绑定活动赚的 key）——优先用用户已有的 Steam 账号，没有就由 Muse 注册新号；OpenID 绑定、加愿望单、领徽章、key 到账跟进一条龙。含实测踩坑：Steam Guard 验证码格子拒绝自动填写、游戏详情隐私没公开会让徽章悄悄锁住、注册 CAPTCHA 过不去时的接管路线。只参加免费活动，一号一领。 |
 | [costco-price-drop-adjustment](costco-price-drop-adjustment/) | 羊毛党 / 购物 | 盯守最近在 Costco 买的东西，30 天退差价窗口内降价就准备申请：小票/订单邮件建台账、同渠道比价（线上价证明不了仓店购买）、促销截止日双时钟、线上表单或仓店退货柜台材料包、退款到账跟踪。含实测经验：生鲜和称重商品不值得跑一趟，小额差价顺路才办。 |
+| [free-trial-tracker](free-trial-tracker/) | 羊毛党 / 购物 | 盯守免费试用和介绍价 offer（Audible、流媒体、软件），把价值吃满、自动续费前取消：offer 台账含介绍价阶梯和 bonus credit 花掉期限、价值提取计划、T-7/T-2/前一天提醒、取消还是保留的算账、retention offer 检查。 |
 | [home-auto-insurance-comparison](home-auto-insurance-comparison/) | 保险 | 车险+房屋保险（+umbrella）同保障比价：先从现有保单 declarations 页建基准，每家报同一规格，deductible 多档报价并书面确认风雹险范围，pay-in-full 与 telematics 条件挑明，总价年化后再排名，换保不断保清单。Muse 不代绑、不代取消。 |
 | [term-life-insurance-comparison](term-life-insurance-comparison/) | 保险 | 人寿定期险跨渠道比价（专属代理、独立 broker、免体检线上核保、雇主团体险）：保额按家庭需求定，每份报价标明假定健康等级，去掉附加险再比，逐家核对年龄口径与临界化验值的核保尺度，健康问题、签字、付款始终用户本人完成。 |
 
