@@ -5,6 +5,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  actions: write
 jobs:
   enable-auto-merge:
     if: github.event.pull_request.user.login == 'ynorvo' && !github.event.pull_request.draft
@@ -15,3 +16,25 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           PR_URL: ${{ github.event.pull_request.html_url }}
         run: gh pr merge --auto --squash "$PR_URL"
+
+      - name: Deploy Pages after merge
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_URL: ${{ github.event.pull_request.html_url }}
+        run: |
+          # A merge made by auto-merge uses GITHUB_TOKEN, so its push event does
+          # not start new workflow runs. Wait for the merge, then dispatch the
+          # Deploy Pages workflow (workflow_dispatch is allowed with GITHUB_TOKEN).
+          for i in $(seq 1 120); do
+            state="$(gh pr view "$PR_URL" --json state --jq .state)"
+            if [ "$state" = "MERGED" ]; then
+              gh workflow run "Deploy Pages" --ref main
+              exit 0
+            fi
+            if [ "$state" = "CLOSED" ]; then
+              echo "PR closed without merge; no deploy needed."
+              exit 0
+            fi
+            sleep 30
+          done
+          echo "PR not merged within 60 minutes; deploy manually if needed."
