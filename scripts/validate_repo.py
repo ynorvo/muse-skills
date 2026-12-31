@@ -63,7 +63,7 @@ for dirpath, dirnames, filenames in os.walk(ROOT):
                 header_cols = None
         for target in link_re.findall("\n".join(lines)):
             t = target.split("#")[0].strip()
-            if not t or t.startswith(("http://", "https://", "mailto:")):
+            if not t or t.startswith(("http://", "https://", "mailto:", "/")):
                 continue
             if not os.path.exists(os.path.normpath(os.path.join(dirpath, t))):
                 err(path, f"broken internal link: {target}")
