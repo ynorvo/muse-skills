@@ -26,7 +26,9 @@ jobs:
           # not start new workflow runs. Wait for the merge, then dispatch the
           # Deploy Pages workflow (workflow_dispatch is allowed with GITHUB_TOKEN).
           for i in $(seq 1 120); do
-            state="$(gh pr view "$PR_URL" --json state --jq .state)"
+            # A failed poll must not stop the loop (bash -e). Retry on the
+            # next cycle; an empty state falls through to sleep.
+            state="$(gh pr view "$PR_URL" --json state --jq .state || true)"
             if [ "$state" = "MERGED" ]; then
               gh workflow run "Deploy Pages" --ref main --repo "$GITHUB_REPOSITORY"
               exit 0
