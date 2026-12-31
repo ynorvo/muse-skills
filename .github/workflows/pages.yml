@@ -29,6 +29,14 @@ jobs:
         with:
           source: ./main-src
           destination: ./_site
+      - name: Point dev baseurl at /dev
+        run: |
+          if [ -f dev-src/_config.yml ]; then
+            sed -i 's|^baseurl:.*|baseurl: "/muse-skills/dev"|' dev-src/_config.yml
+            grep -q '^baseurl:' dev-src/_config.yml || echo 'baseurl: "/muse-skills/dev"' >> dev-src/_config.yml
+          else
+            echo 'baseurl: "/muse-skills/dev"' > dev-src/_config.yml
+          fi
       - name: Build dev site
         uses: actions/jekyll-build-pages@v1
         with:
