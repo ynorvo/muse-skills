@@ -2,7 +2,7 @@
 
 **Free sweepstakes, birthday freebies, cashback portals, bank bonuses & Muse skills for US deal hunters** — maintained by TigerKingLovesPython, lists verified against official pages and updated every **Tuesday, Thursday, and Saturday**.
 
-🇺🇸 **English** · 🇨🇳 [中文](README_CN.md) · 🇪🇸 [Español](README_ES.md)
+🇺🇸 **English** · 🇨🇳 [中文](README_CN.md) · 🇪🇸 [Español](README_ES.md) · 🇫🇷 [Français](README_FR.md)
 
 ⭐ Star this repo if it saves you money · 👁 **Watch** it to get notified when the lists change
 
