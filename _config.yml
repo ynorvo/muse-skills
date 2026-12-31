@@ -1,0 +1,22 @@
+title: muse-skills
+tagline: Free sweepstakes, freebies & Muse skills for US deal hunters
+description: Free sweepstakes, birthday freebies, cashback portals, bank bonuses & Muse skills for US deal hunters — updated Tuesday, Thursday, and Saturday.
+url: "https://ynorvo.github.io"
+baseurl: "/muse-skills"
+
+markdown: kramdown
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+exclude:
+  - scripts
+  - CODEOWNERS
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
