@@ -6,14 +6,14 @@ Last updated: 2026-12-30.
 
 New to Muse? You are welcome to use my invite code **2AFUZP** — enter it in Settings within 48 hours of joining to get 1B tokens. Entirely voluntary.
 
-<!-- author: add referral links -->
+**Referral disclosure:** links marked *(referral)* are the maintainer's personal referral links. Joining through them costs you nothing extra and usually pays *you* a larger new-member bonus than joining directly; the maintainer also earns a referral bonus. Prefer not to? Just type the site's name into your browser instead.
 
 ## General portals
 
 | Portal | Payout | Notes |
 | --- | --- | --- |
-| [Rakuten](https://www.rakuten.com) | PayPal, check, gift cards; over $5, paid quarterly | Browser extension; in-store card-linked offers. Eligible Amex cardmembers can take Membership Rewards points instead of cash (10% back = 10x points); Bilt Points option too. New-member bonus varies by offer shown at signup |
-| [TopCashback](https://www.topcashback.com) | ACH, PayPal, Venmo, gift cards; no minimum for PayPal/ACH | Extension; passes through 100% of retailer commission; Highest Cash Back Guarantee pays 110% of a higher rate at named rivals (claim within 7 days). Some gift-card payouts carry a bonus of up to ~5% |
+| [Rakuten](https://www.rakuten.com/r/YNORVO2?eeid=44749) *(referral)* | PayPal, check, gift cards; over $5, paid quarterly | Browser extension; in-store card-linked offers. Eligible Amex cardmembers can take Membership Rewards points instead of cash (10% back = 10x points); Bilt Points option too. New members joining via referral: **$50 bonus** after $50 of qualifying purchases within 90 days (join by 2027-03-31; amount shown at signup controls) |
+| [TopCashback](https://www.topcashback.com/ref/ynorvo) *(referral)* | ACH, PayPal, Venmo, gift cards; no minimum for PayPal/ACH | Extension; passes through 100% of retailer commission; Highest Cash Back Guarantee pays 110% of a higher rate at named rivals (claim within 7 days). Some gift-card payouts carry a bonus of up to ~5%. New members via referral get a welcome bonus after earning cash back (amount shown at signup) |
 | [BeFrugal](https://www.befrugal.com) | PayPal, direct deposit, Venmo, Zelle from $0.01; check from $25 | Extension; 125% highest-rate guarantee (claim within 24 hours). $10 signup bonus after earning $10–$20 cash back in the first year, depending on the link |
 | [RetailMeNot](https://www.retailmenot.com) | PayPal or Venmo; $5.01 approved minimum | Coupon-first: cash back stacks with its own promo codes. Extension auto-tests codes |
 | [Mr. Rebates](https://www.mrrebates.com) | PayPal, Venmo, check, Amazon gift card; $10 minimum | $5 bonus after first purchase; referral pays 20% of friends' cash back for life. Inactivity fee after 12 months without login |
@@ -59,8 +59,8 @@ These live inside your card account: activate/add the offer to a specific card f
 
 | App | Payout | Notes |
 | --- | --- | --- |
-| [Fetch](https://fetch.com) | Points for gift cards/cash cards (~1,000 pts ≈ $1; most rewards from 3,000 pts) | Snap any receipt for at least 25 pts; paper receipts within 14 days. Points expire after 90 days of inactivity |
-| [Ibotta](https://www.ibotta.com) | Cash to bank/PayPal/gift cards, $20 minimum | Add specific product offers before shopping; receipt within 7 days of purchase. Real cash, exact item/size matching |
+| [Fetch](https://fetch.com) *(referral code `1V3R3D`)* | Points for gift cards/cash cards (~1,000 pts ≈ $1; most rewards from 3,000 pts) | Snap any receipt for at least 25 pts; paper receipts within 14 days. Points expire after 90 days of inactivity. Enter referral code **1V3R3D** at signup for bonus points (amount shown in app) |
+| [Ibotta](https://ibotta.onelink.me/iUfE/8cc13c64?friend_code=uxdmljl) *(referral)* | Cash to bank/PayPal/gift cards, $20 minimum | Add specific product offers before shopping; receipt within 7 days of purchase. Real cash, exact item/size matching. New users via referral get a welcome bonus after redeeming offers (amount shown in app) |
 | [Checkout 51](https://www.checkout51.com) | PayPal, Venmo (US), or check, $20 minimum | Weekly grocery/household offers (Sun–Sat); upload receipt while the offer is live |
 | [Upside](https://www.upside.com) | Bank account or gift cards | Claim a gas/grocery/restaurant offer in the app before paying with a linked card; offers are location-personalized |
 
