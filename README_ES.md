@@ -1,6 +1,6 @@
 # muse-skills
 
-🇺🇸 [English](README.md) · 🇨🇳 [中文](README_CN.md) · 🇪🇸 **Español**
+🇺🇸 [English](README.md) · 🇨🇳 [中文](README_CN.md) · 🇪🇸 **Español** · 🇫🇷 [Français](README_FR.md)
 
 **Sorteos gratis, regalos de cumpleaños, portales de cashback, bonos bancarios y skills de Muse para cazadores de ofertas en EE. UU.** — mantenido por TigerKingLovesPython, con listas verificadas en páginas oficiales y actualizadas cada **martes, jueves y sábado**.
 

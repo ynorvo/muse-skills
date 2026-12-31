@@ -1,6 +1,6 @@
 # muse-skills
 
-🇺🇸 [English](README.md) · 🇨🇳 **中文** · 🇪🇸 [Español](README_ES.md)
+🇺🇸 [English](README.md) · 🇨🇳 **中文** · 🇪🇸 [Español](README_ES.md) · 🇫🇷 [Français](README_FR.md)
 
 TigerKingLovesPython 的 Muse 技能（skills）合集。每个技能都是自包含的文件夹，拿走就能用，不用等任何目录站收录。
 
