@@ -1,0 +1,48 @@
+name: Deploy Pages
+on:
+  push:
+    branches: [main, dev]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v7
+        with:
+          ref: main
+          path: main-src
+      - name: Checkout dev
+        uses: actions/checkout@v7
+        with:
+          ref: dev
+          path: dev-src
+      - name: Build main site
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./main-src
+          destination: ./_site
+      - name: Build dev site
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./dev-src
+          destination: ./_site/dev
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
