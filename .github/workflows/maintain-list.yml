@@ -13,6 +13,7 @@ on:
 permissions:
   contents: write
   issues: write
+  actions: write
 
 concurrency: maintain-list
 
@@ -31,22 +32,39 @@ jobs:
         run: python3 scripts/sync_board_sweeps.py
 
       - name: Commit list and board changes if any
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TZ: America/New_York
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          msg="Prune expired sweepstakes, sort by end date, sync deals board"
           git add free-sweepstakes-list.md board/items*.json
           if git diff --cached --quiet; then
             echo "No changes."
             exit 0
           fi
-          git commit -m "Prune expired sweepstakes, sort by end date, sync deals board"
-          # Another push may land first; rebase on it and retry.
+          git commit -m "$msg"
+          # Another push may land first; rebase on it, rebuild from the new
+          # list, and retry.
           for attempt in 1 2 3; do
             if git push; then
+              # Pushes made with GITHUB_TOKEN do not trigger other workflows.
+              gh workflow run "Deploy Pages" --ref "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY"
               exit 0
             fi
             sleep 5
             git pull --rebase
+            python3 scripts/maintain_list.py maintain
+            python3 scripts/sync_board_sweeps.py
+            git add free-sweepstakes-list.md board/items*.json
+            if ! git diff --cached --quiet; then
+              if [ "$(git log -1 --format=%s)" = "$msg" ]; then
+                git commit --amend --no-edit
+              else
+                git commit -m "$msg"
+              fi
+            fi
           done
           echo "Push failed after 3 attempts."
           exit 1

@@ -43,10 +43,13 @@ function render(){
   listEl.innerHTML=rows.map(i=>{
     const t=lang==='zh'?i.title_zh:lang==='es'?i.title_es:i.title;
     const d=lang==='zh'?i.desc_zh:lang==='es'?i.desc_es:i.desc;
+    const fb=i.fallback_en||[];
+    const tl=lang!=='en'&&fb.includes(lang==='zh'?'title_zh':'title_es')?' lang="en"':'';
+    const dl=lang!=='en'&&fb.includes(lang==='zh'?'desc_zh':'desc_es')?' lang="en"':'';
     return '<div style="border:1px solid #ddd;border-radius:12px;padding:12px 16px;margin-bottom:10px">'+
     '<div style="font-size:12px;color:#2563eb">'+esc(catLabel(i.cat_en))+(i.ends?' · '+esc(I18N[lang].ends)+': '+esc(i.ends):'')+'</div>'+
-    '<a href="'+esc(i.link)+'" style="font-size:17px;font-weight:600;text-decoration:none">'+esc(t)+'</a>'+
-    (d?'<div style="color:#555;margin-top:4px">'+esc(d)+'</div>':'')+'</div>'}).join('');
+    '<a href="'+esc(i.link)+'" style="font-size:17px;font-weight:600;text-decoration:none"'+tl+'>'+esc(t)+'</a>'+
+    (d?'<div style="color:#555;margin-top:4px"'+dl+'>'+esc(d)+'</div>':'')+'</div>'}).join('');
 }
 document.getElementById('q').addEventListener('input',render);
 setLang('en');

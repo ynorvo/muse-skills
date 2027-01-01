@@ -7,7 +7,8 @@ entries match the list exactly.
 
 Existing entries keep their zh/es translations and get a fresh Ends date and
 English description. New list rows are added with English text for zh/es until
-someone translates them; rows no longer in the list are removed.
+someone translates them, and list those fields in `fallback_en` so the board
+marks them as English; rows no longer in the list are removed.
 """
 import glob
 import json
@@ -28,6 +29,10 @@ def is_separator(line):
     return bool(re.match(r"^\|[\s:|-]+\|$", line.strip()))
 
 
+def norm_cell(cell):
+    return re.sub(r"\s+", " ", cell.strip()).lower()
+
+
 def is_sweeps(item):
     return item.get("cat_en") == "Sweepstakes"
 
@@ -35,16 +40,19 @@ def is_sweeps(item):
 def read_list():
     lines = open(LIST, encoding="utf-8").read().splitlines()
     rows, seen, i = [], set(), 0
+    found_table = False
     while i < len(lines):
         line = lines[i]
-        if line.startswith("| Promotion |") and i + 1 < len(lines) and is_separator(lines[i + 1]):
+        if line.lstrip().startswith("|") and i + 1 < len(lines) and is_separator(lines[i + 1]):
             header = split_row(line)
-            if not all(c in header for c in ("Promotion", "Prize", "Ends")):
-                i += 1
-                continue
-            name_idx = header.index("Promotion")
-            prize_idx = header.index("Prize")
-            ends_idx = header.index("Ends")
+            norm = [norm_cell(c) for c in header]
+            required = ("promotion", "prize", "ends")
+            if not all(c in norm for c in required):
+                sys.exit(f"Unrecognized promotion table header: {line}")
+            found_table = True
+            name_idx = norm.index("promotion")
+            prize_idx = norm.index("prize")
+            ends_idx = norm.index("ends")
             ncols = len(header)
             i += 2
             while i < len(lines) and lines[i].startswith("|"):
@@ -64,6 +72,8 @@ def read_list():
                 i += 1
         else:
             i += 1
+    if not found_table:
+        sys.exit(f"No promotion table found in {LIST}")
     return rows
 
 
@@ -111,6 +121,7 @@ def main():
                 "desc_zh": desc,
                 "title_es": title,
                 "desc_es": desc,
+                "fallback_en": ["title_zh", "desc_zh", "title_es", "desc_es"],
             }
         new_sweeps.append(it)
 
