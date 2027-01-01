@@ -23,7 +23,11 @@ jobs:
   maintain:
     runs-on: ubuntu-latest
     steps:
+      # Always base the maintenance branch on main, even when the workflow
+      # is dispatched manually from another branch (the PR targets main).
       - uses: actions/checkout@v7
+        with:
+          ref: main
 
       - name: Prune expired rows and sort by end date
         env:
@@ -34,10 +38,11 @@ jobs:
         run: python3 scripts/sync_board_sweeps.py
 
       # Open a PR instead of pushing to main, so the change goes
-      # through the same review and checks as any other PR. No
-      # Deploy Pages dispatch here: that happens after the PR
-      # merges, via the auto-merge workflow's polling (a merge made
-      # with GITHUB_TOKEN does not trigger the push workflow).
+      # through the same review and checks as any other PR. Deploy
+      # Pages happens after the PR merges, via the auto-merge
+      # workflow's polling (a merge made with GITHUB_TOKEN does not
+      # trigger the push workflow), with a safety-net dispatch at the
+      # end of this run.
       - name: Open pull request with list and board changes if any
         env:
           GH_TOKEN: ${{ github.token }}
@@ -92,3 +97,13 @@ jobs:
               echo "Dead-link issue already open; not duplicating."
             fi
           fi
+
+      - name: Ensure main is deployed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # A maintenance PR that merges after auto-merge's 5.5-hour polling
+          # window never dispatches Deploy Pages (its GITHUB_TOKEN merge does
+          # not trigger the push workflow). Dispatch it here so main is
+          # published even when there are no changes today.
+          gh workflow run "Deploy Pages" --ref main --repo "$GITHUB_REPOSITORY"

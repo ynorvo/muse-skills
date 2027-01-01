@@ -86,4 +86,4 @@ jobs:
             fi
             sleep 30
           done
-          echo "PR not merged within 5.5 hours (job limit 6 hours); deploy manually if needed."
+          echo "PR not merged within 5.5 hours (job limit 6 hours); the next maintain-list run will dispatch Deploy Pages."
