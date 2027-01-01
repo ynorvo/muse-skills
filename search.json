@@ -1,0 +1,5 @@
+---
+layout: null
+sitemap: false
+---
+{% assign docs = site.pages | sort: "url" %}{% capture items %}{% for p in docs %}{% if p.url contains ".html" or p.url == "/" or p.dir == "/board/" %}{% assign parts = p.url | split: "/" %}{% assign last = parts | last %}{% assign ok = false %}{% if parts.size == 2 or p.url == "/" or p.dir == "/board/" %}{% assign ok = true %}{% endif %}{% if last == "SKILL.html" %}{% assign ok = true %}{% endif %}{% if ok %},{"title":{{ p.title | default: site.title | jsonify }},"url":{{ p.url | relative_url | jsonify }},"content":{{ p.content | strip_html | normalize_whitespace | jsonify }}}{% endif %}{% endif %}{% endfor %}{% endcapture %}[{{ items | remove_first: "," }}]
