@@ -10,6 +10,11 @@
     table.querySelectorAll("tbody tr").forEach(function (row) {
       Array.prototype.forEach.call(row.children, function (cell, i) {
         if (headers[i]) cell.setAttribute("data-label", headers[i]);
+        // Keep all cell content in one grid item, so mobile cards do not split inline text.
+        var span = document.createElement("span");
+        span.className = "cell";
+        while (cell.firstChild) span.appendChild(cell.firstChild);
+        cell.appendChild(span);
       });
     });
   });
@@ -26,14 +31,18 @@
     if (index) return Promise.resolve(index);
     if (!loading) {
       loading = fetch(input.getAttribute("data-index"), { cache: "no-cache" })
-        .then(function (res) { return res.ok ? res.json() : []; })
+        .then(function (res) {
+          if (!res.ok) throw new Error(res.status);
+          return res.json();
+        })
         .then(function (data) {
           index = Array.isArray(data) ? data : [];
           return index;
         })
         .catch(function () {
-          index = [];
-          return index;
+          // Do not cache a failure; let a later search try again.
+          loading = null;
+          return [];
         });
     }
     return loading;

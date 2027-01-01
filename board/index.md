@@ -28,7 +28,7 @@ let ITEMS=[];let cats=[];
 function esc(v){return String(v==null?'':v).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]))}
 Promise.all([0,1,2].map(n=>fetch('items'+n+'.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}))).then(parts=>{ITEMS=parts.flat();cats=[...new Set(ITEMS.map(i=>i.cat_en))];setLang(lang)}).catch(()=>{loadError=true;setLang(lang)});
 function catLabel(c){const it=ITEMS.find(i=>i.cat_en===c);return it?(lang==='zh'?it.cat_zh:lang==='es'?it.cat_es:it.cat_en):c}
-function setLang(l){lang=l;document.getElementById('title').textContent=I18N[l].title;document.getElementById('intro').textContent=I18N[l].intro;document.getElementById('q').placeholder=I18N[l].search;document.getElementById('star').textContent=I18N[l].star;render()}
+function setLang(l){lang=l;document.querySelector('main').setAttribute('lang',l);document.getElementById('title').textContent=I18N[l].title;document.getElementById('intro').textContent=I18N[l].intro;document.getElementById('q').placeholder=I18N[l].search;document.getElementById('star').textContent=I18N[l].star;render()}
 function chip(label,val){const b=document.createElement('button');b.textContent=label;b.style.cssText='padding:6px 14px;border-radius:999px;border:1px solid #999;background:'+(activeTag===val?'#2563eb':'transparent')+';color:'+(activeTag===val?'#fff':'inherit');b.onclick=()=>{activeTag=val;render()};return b}
 function render(){
   const tagsEl=document.getElementById('tags');tagsEl.innerHTML='';

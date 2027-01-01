@@ -209,6 +209,7 @@ td a { font-weight: 500; }
     gap: 8px;
     font-size: 0.92rem;
   }
+  td > .cell { min-width: 0; }
   td::before {
     content: attr(data-label);
     font-size: 0.72rem;
