@@ -29,13 +29,14 @@ function esc(v){return String(v==null?'':v).replace(/[&<>"']/g,ch=>({'&':'&amp;'
 Promise.all([0,1,2].map(n=>fetch('items'+n+'.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}))).then(parts=>{ITEMS=parts.flat();cats=[...new Set(ITEMS.map(i=>i.cat_en))];setLang(lang)}).catch(()=>{loadError=true;setLang(lang)});
 function catLabel(c){const it=ITEMS.find(i=>i.cat_en===c);return it?(lang==='zh'?it.cat_zh:lang==='es'?it.cat_es:it.cat_en):c}
 function setLang(l){lang=l;document.querySelector('main').setAttribute('lang',l);document.getElementById('title').textContent=I18N[l].title;document.getElementById('intro').textContent=I18N[l].intro;document.getElementById('q').placeholder=I18N[l].search;document.getElementById('star').textContent=I18N[l].star;render()}
-function chip(label,val){const b=document.createElement('button');b.textContent=label;b.style.cssText='padding:6px 14px;border-radius:999px;border:1px solid #999;background:'+(activeTag===val?'#2563eb':'transparent')+';color:'+(activeTag===val?'#fff':'inherit');b.onclick=()=>{activeTag=val;render()};return b}
+function chip(label,val){const b=document.createElement('button');b.textContent=label;b.dataset.tag=val;b.setAttribute('aria-pressed',activeTag===val?'true':'false');b.style.cssText='padding:6px 14px;border-radius:999px;border:1px solid #999;background:'+(activeTag===val?'#2563eb':'transparent')+';color:'+(activeTag===val?'#fff':'inherit');b.onclick=()=>{activeTag=val;render()};return b}
 function render(){
-  const tagsEl=document.getElementById('tags');tagsEl.innerHTML='';
+  const tagsEl=document.getElementById('tags');const hadTagFocus=tagsEl.contains(document.activeElement);tagsEl.innerHTML='';
   const listEl=document.getElementById('list');
   if(loadError){document.getElementById('count').textContent='';listEl.innerHTML='<p style="color:#b00020">'+esc(I18N[lang].err)+'</p>';return}
   tagsEl.appendChild(chip(I18N[lang].all,''));
   cats.forEach(c=>tagsEl.appendChild(chip(catLabel(c),c)));
+  if(hadTagFocus){const btn=[...tagsEl.children].find(b=>b.dataset.tag===activeTag)||tagsEl.querySelector('button');if(btn)btn.focus()}
   const q=document.getElementById('q').value.toLowerCase();
   const rows=ITEMS.filter(i=>(!activeTag||i.cat_en===activeTag)&&(!q||(i.title+' '+i.title_zh+' '+i.title_es+' '+i.desc+' '+i.desc_zh+' '+i.desc_es).toLowerCase().includes(q)))
     .sort((a,b)=>(a.ends?0:1)-(b.ends?0:1)||(a.ends||'').localeCompare(b.ends||''));

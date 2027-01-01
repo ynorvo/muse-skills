@@ -33,19 +33,26 @@ def is_separator(line):
     return bool(re.match(r"^\|[\s:|-]+\|$", line.strip()))
 
 
+def norm_cell(cell):
+    return re.sub(r"\s+", " ", cell.strip()).lower()
+
+
 def maintain(today):
     lines = open(LIST, encoding="utf-8").read().splitlines()
     out, removed, i = [], [], 0
     while i < len(lines):
         line = lines[i]
-        if line.startswith("| Promotion |") and i + 1 < len(lines) and is_separator(lines[i + 1]):
+        if line.lstrip().startswith("|") and i + 1 < len(lines) and is_separator(lines[i + 1]):
             header, sep = line, lines[i + 1]
             header_cells = split_row(header)
+            norm = [norm_cell(c) for c in header_cells]
+            if not all(c in norm for c in ("promotion", "prize", "ends")):
+                sys.exit(f"Unrecognized promotion table header: {line}")
             ncols = len(header_cells)
-            ends_idx = header_cells.index("Ends")
-            name_idx = header_cells.index("Promotion")
+            ends_idx = norm.index("ends")
+            name_idx = norm.index("promotion")
             rows, i = [], i + 2
-            while i < len(lines) and lines[i].startswith("|"):
+            while i < len(lines) and lines[i].lstrip().startswith("|"):
                 cells = split_row(lines[i])
                 if len(cells) != ncols:
                     sys.exit(f"Malformed row (expected {ncols} columns): {lines[i]}")

@@ -55,7 +55,7 @@ def read_list():
             ends_idx = norm.index("ends")
             ncols = len(header)
             i += 2
-            while i < len(lines) and lines[i].startswith("|"):
+            while i < len(lines) and lines[i].lstrip().startswith("|"):
                 cells = split_row(lines[i])
                 if len(cells) != ncols:
                     sys.exit(f"Malformed row (expected {ncols} columns): {lines[i]}")
@@ -101,10 +101,14 @@ def main():
             old_ends = it.get("ends") or ""
             it["desc"] = desc
             it["ends"] = ends
+            fallback = it.get("fallback_en") or []
             if old_ends and old_ends != ends:
                 for k in ("desc_zh", "desc_es"):
-                    if it.get(k):
+                    if it.get(k) and k not in fallback:
                         it[k] = re.sub(r"\d{4}-\d{2}-\d{2}\s*$", ends, it[k])
+            for k in ("desc_zh", "desc_es"):
+                if k in fallback:
+                    it[k] = desc
         else:
             added.append(title)
             it = {

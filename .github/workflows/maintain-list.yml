@@ -33,7 +33,6 @@ jobs:
 
       - name: Commit list and board changes if any
         env:
-          GH_TOKEN: ${{ github.token }}
           TZ: America/New_York
         run: |
           git config user.name "github-actions[bot]"
@@ -49,8 +48,6 @@ jobs:
           # list, and retry.
           for attempt in 1 2 3; do
             if git push; then
-              # Pushes made with GITHUB_TOKEN do not trigger other workflows.
-              gh workflow run "Deploy Pages" --ref "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY"
               exit 0
             fi
             sleep 5
@@ -68,6 +65,15 @@ jobs:
           done
           echo "Push failed after 3 attempts."
           exit 1
+
+      - name: Deploy Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # Pushes made with GITHUB_TOKEN do not trigger other workflows.
+          # Always dispatch on a successful run, including no-change reruns
+          # that may need to replace a failed earlier dispatch.
+          gh workflow run "Deploy Pages" --ref "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY"
 
       - name: Check promotion and rules links
         run: python3 scripts/maintain_list.py check-links
