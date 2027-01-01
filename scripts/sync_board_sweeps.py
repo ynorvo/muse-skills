@@ -1,29 +1,22 @@
 #!/usr/bin/env python3
 """Sync sweepstakes rows from free-sweepstakes-list.md into board/items*.json.
 
-Removes expired sweepstakes (and ones no longer in the list), refreshes Ends
-and the English description of the rest while keeping their zh/es
-translations, and appends new list rows (English text reused for zh/es until
-someone translates them).
+The list is the source of truth: expired rows are already pruned by
+`maintain_list.py maintain`, so this script makes the board's Sweepstakes
+entries match the list exactly.
 
-Run after `maintain_list.py maintain` so expired rows are already gone from
-the list.
+Existing entries keep their zh/es translations and get a fresh Ends date and
+English description. New list rows are added with English text for zh/es until
+someone translates them; rows no longer in the list are removed.
 """
 import glob
 import json
 import re
 import sys
-from datetime import date
 
 LIST = "free-sweepstakes-list.md"
 BOARD = sorted(glob.glob("board/items*.json"))
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
-CAT = {
-    "cat": "Sweepstakes 抽奖",
-    "cat_en": "Sweepstakes",
-    "cat_zh": "抽奖",
-    "cat_es": "Sorteos",
-}
 LINK = "../free-sweepstakes-list.html"
 
 
@@ -36,10 +29,10 @@ def is_separator(line):
 
 
 def is_sweeps(item):
-    return item.get("tags") == ["sweepstakes"] or item.get("cat_en") == "Sweepstakes"
+    return item.get("cat_en") == "Sweepstakes"
 
 
-def read_list(today):
+def read_list():
     lines = open(LIST, encoding="utf-8").read().splitlines()
     rows, seen, i = [], set(), 0
     while i < len(lines):
@@ -61,14 +54,13 @@ def read_list(today):
                 m = re.match(r"^\[([^\]]+)\]\((https?://[^)\s]+)\)$", cells[name_idx])
                 if not m:
                     sys.exit(f"Missing [name](link) in Promotion cell: {lines[i]}")
-                title, url = m.groups()
+                title = m.group(1)
                 ends = cells[ends_idx]
                 if not DATE_RE.match(ends):
                     sys.exit(f"No Ends date in row: {lines[i]}")
-                # Expired rows should already be gone; skip any that remain.
-                if date.fromisoformat(ends) >= today and title not in seen:
+                if title not in seen:
                     seen.add(title)
-                    rows.append((title, cells[prize_idx], ends, url))
+                    rows.append((title, cells[prize_idx], ends))
                 i += 1
         else:
             i += 1
@@ -76,12 +68,9 @@ def read_list(today):
 
 
 def main():
-    today = date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else date.today()
-    rows = read_list(today)
+    rows = read_list()
 
-    files = []
-    for path in BOARD:
-        files.append((path, json.load(open(path, encoding="utf-8"))))
+    files = [(path, json.load(open(path, encoding="utf-8"))) for path in BOARD]
 
     old_sweeps, old_pos = {}, None
     for path, items in files:
@@ -91,8 +80,8 @@ def main():
                 if old_pos is None:
                     old_pos = (path, idx)
 
-    new_sweeps, added, updated = [], 0, 0
-    for title, prize, ends, url in rows:
+    new_sweeps, added, updated = [], [], 0
+    for title, prize, ends in rows:
         desc = f"{prize} · {ends}"
         old = old_sweeps.get(title)
         if old:
@@ -107,17 +96,17 @@ def main():
                     if it.get(k):
                         it[k] = re.sub(r"\d{4}-\d{2}-\d{2}\s*$", ends, it[k])
         else:
-            added += 1
+            added.append(title)
             it = {
-                "cat": CAT["cat"],
+                "cat": "Sweepstakes 抽奖",
                 "title": title,
                 "desc": desc,
                 "ends": ends,
                 "link": LINK,
                 "tags": ["sweepstakes"],
-                "cat_en": CAT["cat_en"],
-                "cat_zh": CAT["cat_zh"],
-                "cat_es": CAT["cat_es"],
+                "cat_en": "Sweepstakes",
+                "cat_zh": "抽奖",
+                "cat_es": "Sorteos",
                 "title_zh": title,
                 "desc_zh": desc,
                 "title_es": title,
@@ -140,8 +129,10 @@ def main():
                 f.write(json.dumps(kept, ensure_ascii=False, separators=(",", ":")))
 
     for t in removed:
-        print(f"Removed expired/absent sweepstakes: {t}")
-    print(f"Board sweepstakes: {len(rows)} from list, {added} added, {updated} updated, {len(removed)} removed.")
+        print(f"Removed sweepstakes not in list: {t}")
+    for t in added:
+        print(f"Added sweepstakes (English only, needs zh/es translation): {t}")
+    print(f"Board sweepstakes: {len(rows)} in list, {len(added)} added, {updated} updated, {len(removed)} removed.")
     if not changed:
         print("Board unchanged.")
 
