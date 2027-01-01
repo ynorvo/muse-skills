@@ -59,6 +59,12 @@ New to Muse? You are welcome to use my invite code **2AFUZP** — enter it in Se
 | [Cracker Barrel](https://www.crackerbarrel.com/rewards) | Free dessert | Cracker Barrel Rewards account; at least one qualifying purchase in the prior 12 months and birthday added **before** your birthday month. Reward added on the 1st of your birth month, valid 45 days, dessert menu items only (excludes candy). |
 | [BJ's Restaurant & Brewhouse](https://www.bjsrestaurants.com/rewards) | Birthday Pizookie | BJ's Premier Rewards PLUS account with birthday saved. |
 
+## Movies
+
+| Brand | Birthday freebie | How to claim |
+| --- | --- | --- |
+| [AMC Theatres](https://www.amctheatres.com/amcstubs/terms-and-conditions) | Free large popcorn (free Stubs Insider tier); A-List, Premiere and Premiere GO! also get a free large fountain drink | Free AMC Stubs account with birthday saved; join and add your birthday at least 30 days before your birth month (enrollment must be active one calendar month). Gift loads on the 1st of your birthday month, valid one calendar month, auto-redeemed when ordering concessions with your Stubs account. |
+
 ## Beauty & Retail
 
 | Brand | Birthday freebie | How to claim |

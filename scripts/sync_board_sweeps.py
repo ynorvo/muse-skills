@@ -53,6 +53,8 @@ def read_list():
             name_idx = norm.index("promotion")
             prize_idx = norm.index("prize")
             ends_idx = norm.index("ends")
+            how_idx = norm.index("how to enter") if "how to enter" in norm else None
+            rules_idx = norm.index("rules") if "rules" in norm else None
             ncols = len(header)
             i += 2
             while i < len(lines) and lines[i].lstrip().startswith("|"):
@@ -68,7 +70,16 @@ def read_list():
                     sys.exit(f"No Ends date in row: {lines[i]}")
                 if title not in seen:
                     seen.add(title)
-                    rows.append((title, cells[prize_idx], ends))
+                    how = cells[how_idx] if how_idx is not None else ""
+                    mail_only = bool(re.search(r"only free[^.]*mail|mail[^.]*only free", how, re.I))
+                    link = m.group(2)
+                    if mail_only:
+                        link = LINK
+                        if rules_idx is not None:
+                            rules = re.search(r"\((https?://[^)\s]+)\)", cells[rules_idx])
+                            if rules:
+                                link = rules.group(1)
+                    rows.append((title, cells[prize_idx], ends, link, mail_only))
                 i += 1
         else:
             i += 1
@@ -91,16 +102,17 @@ def main():
                     old_pos = (path, idx)
 
     new_sweeps, added, updated = [], [], 0
-    for title, prize, ends in rows:
-        desc = f"{prize} · {ends}"
+    for title, prize, ends, url, mail_only in rows:
+        desc = f"{prize} · Free entry by mail only · {ends}" if mail_only else f"{prize} · {ends}"
         old = old_sweeps.get(title)
         if old:
             it = dict(old)
-            if it.get("ends") != ends or it.get("desc") != desc:
+            if it.get("ends") != ends or it.get("desc") != desc or it.get("link") != url:
                 updated += 1
             old_ends = it.get("ends") or ""
             it["desc"] = desc
             it["ends"] = ends
+            it["link"] = url
             fallback = it.get("fallback_en") or []
             if old_ends and old_ends != ends:
                 for k in ("desc_zh", "desc_es"):
@@ -116,7 +128,7 @@ def main():
                 "title": title,
                 "desc": desc,
                 "ends": ends,
-                "link": LINK,
+                "link": url,
                 "tags": ["sweepstakes"],
                 "cat_en": "Sweepstakes",
                 "cat_zh": "抽奖",
