@@ -8,6 +8,7 @@ Last updated: 2026-12-31.
 
 | Deal | Ends | How it works |
 | --- | --- | --- |
+| [Dunkin' — free hot or iced coffee with code FIRSTCUPOF2027](https://www.dunkindonuts.com/en/dunkinrewards) | 2027-01-03 | In the Dunkin' app, Add Promo Code `FIRSTCUPOF2027` for a free small, medium or large hot or iced coffee reward; excludes Cold Brew, Nitro Cold Brew, espresso beverages and XL hot coffee; one-time use, participating US locations, present the digital coupon before payment |
 | [Walmart — Glade holiday air freshener spray, 2 bottles](https://www.walmart.com/ip/Glade-Soft-Mist-Air-Freshener-Room-Spray-Cozy-Gingerbread-7-3oz-1-count/19826623602) | — | Reported $1.48/bottle; claim the $3 digital barcode on Glade's promo page, buy 2, scan at checkout = $0 |
 | [Target — Vaseline vanilla body lotion 2 oz](https://www.target.com/p/vaseline-comfort-body-lotion-vanilla-2oz/-/A-95186272) | 2027-01-02 | $1.99 item with a $2 Target Circle coupon = $0 (cart needs another item; Target blocks $0 orders) |
 | [Target — Good Warrior jalapeño beef stick 1 oz](https://www.target.com/p/good-warrior-jalape-241-o-pepper-beef-meat-sticks-1oz/-/A-1007114590) | 2026-12-31 | $2.69, Fetch 100% back offer, limit 2 *(account-targeted)* |
