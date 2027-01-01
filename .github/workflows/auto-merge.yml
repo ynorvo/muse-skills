@@ -47,14 +47,14 @@ jobs:
             exit 0
           fi
           # gh reports the Actions bot as github-actions[bot] or
-          # app/github-actions depending on the API surface.
-          case "$author" in
-            github-actions|github-actions[bot]|app/github-actions)
-              case "$head_ref" in
-                maintain-*) exit 0 ;;
-              esac
-              ;;
-          esac
+          # app/github-actions depending on the API surface. Compare
+          # exact strings: a case pattern would treat [bot] as a
+          # character class.
+          if [ "$author" = "github-actions[bot]" ] || [ "$author" = "app/github-actions" ] || [ "$author" = "github-actions" ]; then
+            case "$head_ref" in
+              maintain-*) exit 0 ;;
+            esac
+          fi
           echo "::error::PR is not eligible for auto-merge (author=$author, head=$head_ref)."
           exit 1
       - name: Enable auto-merge (squash)
