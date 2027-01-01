@@ -68,7 +68,7 @@ def read_list():
                     sys.exit(f"No Ends date in row: {lines[i]}")
                 if title not in seen:
                     seen.add(title)
-                    rows.append((title, cells[prize_idx], ends))
+                    rows.append((title, cells[prize_idx], ends, m.group(2)))
                 i += 1
         else:
             i += 1
@@ -91,7 +91,7 @@ def main():
                     old_pos = (path, idx)
 
     new_sweeps, added, updated = [], [], 0
-    for title, prize, ends in rows:
+    for title, prize, ends, url in rows:
         desc = f"{prize} · {ends}"
         old = old_sweeps.get(title)
         if old:
@@ -101,6 +101,7 @@ def main():
             old_ends = it.get("ends") or ""
             it["desc"] = desc
             it["ends"] = ends
+            it["link"] = url
             fallback = it.get("fallback_en") or []
             if old_ends and old_ends != ends:
                 for k in ("desc_zh", "desc_es"):
@@ -116,7 +117,7 @@ def main():
                 "title": title,
                 "desc": desc,
                 "ends": ends,
-                "link": LINK,
+                "link": url,
                 "tags": ["sweepstakes"],
                 "cat_en": "Sweepstakes",
                 "cat_zh": "抽奖",
