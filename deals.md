@@ -2,7 +2,7 @@
 
 Time-sensitive deals that do not fit [Freebies](freebies.md) (net $0) or [Money Makers](money-makers.md) (coupons + rebates exceed what you pay): price glitches, stacking promotions, and limited-window offers. All amounts are **tax excluded** unless stated — sales tax is added at checkout. Deals here can die at any moment; always verify the final price in your own cart before paying.
 
-Last updated: 2026-12-30.
+Last updated: 2027-01-01.
 
 ## Costco.com — Pharmacy supplements, buy 5 save $60 (price glitch, YMMV)
 
@@ -47,3 +47,21 @@ Prices checked 2026-12-23/24 — recheck before ordering, prices and qualifying 
 Any other qualifying pharmacy item works the same way: look for "Item Qualifies for Pharmacy Buy More, Save More Promotion" on the product page, prefer items that also carry a manufacturer's savings, and run the formula before checkout. Only stock up on what you will actually use before it expires — a glitch price on five bottles you never open is not a deal.
 
 Method via a Xiaohongshu post by 小惊喜; independently verified with two confirmed orders. Maintained by TigerKingLovesPython with Muse. See also [Freebies](freebies.md), [Money Makers](money-makers.md), and the [Costco price-drop adjustment skill](costco-price-drop-adjustment/).
+
+## Costco — January 2027 Member-Only Warehouse Savings highlights
+
+**Ends: 2027-01-18** (book valid 2026-12-21 through 2027-01-18, warehouse and online unless noted; U.S. warehouses closed 2027-01-01). No coupon to clip — savings come off at checkout. Prices below checked on costco.com 2027-01-01; warehouse prices can vary by location and online prices may be higher. Only the strongest offers are listed; the full book is on Costco's Warehouse Savings page.
+
+| Offer | Price / savings | Limit | Notes |
+| --- | --- | ---: | --- |
+| Michelin tires, set of 4 | **Save $80**, installation included | 3 instant savings per household | Runs longer than the book: purchase by **2027-01-24** |
+| Dell Plus 16" touchscreen laptop (16GB RAM, 512GB SSD), item 2014292 | **$799.99 after $400 off** (was $1,199.99) | 2 | Warehouse & online |
+| Dyson V10 Konical cordless vacuum, item 6264351 | Save $150 | 5 | Warehouse & online |
+| Samsung Galaxy Watch9 | Save $80, includes 2 fast chargers | 5 | Warehouse & online |
+| Huggies Plus diapers, sizes 1–7 | Save $10 | — | Warehouse & online |
+| Charmin Ultra Soft bath tissue, 30 rolls, item 2048748 | **$23.99 after $6 off** | 2 | Warehouse & online |
+| Starbucks Pike Place Roast ground coffee, 32 oz, item 1911105 | Save $6 | 6 | Warehouse & online; shelf price varies |
+
+Shorter weekly featured offers (not part of the book): Bose QuietComfort SC headphones (2nd Gen), item 2058979, **$179.99 after $140 off through 2027-01-03**, limit 5; Kirkland Signature Colombian Coffee dark roast, 3 lb, item 17767, **$15.99 after $4 off through 2027-01-03**, limit 5.
+
+No free or near-free items in this book — it is a January-basics restock (diapers, paper goods, coffee, vitamins) plus a few big-ticket markdowns above. If you are already going, Charmin, coffee, and diapers are the stock-up picks; Michelin is the one to plan around if tires are due this winter.
