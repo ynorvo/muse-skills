@@ -1,10 +1,11 @@
 name: Maintain free sweepstakes list
 
 # Deterministic upkeep only: prune expired rows, sort by end date,
-# check links. Finding/classifying promotions stays with the Muse scan
-# (Wed/Sun ~11:23 ET); this runs just before it. Cron is UTC and does
-# not follow US daylight saving, so local time drifts by an hour —
-# harmless here.
+# check links. Finding/classifying promotions stays with the Muse scan.
+# Runs overnight at 08:00 UTC daily (03:00 ET in standard time,
+# 04:00 ET in daylight time; cron is UTC and does not follow US
+# daylight saving, so local time drifts by an hour — harmless here).
+# Changes land via a pull request instead of a direct push to main.
 on:
   schedule:
     - cron: "0 8 * * *"
@@ -13,6 +14,7 @@ on:
 permissions:
   contents: write
   issues: write
+  pull-requests: write
   actions: write
 
 concurrency: maintain-list
@@ -31,8 +33,14 @@ jobs:
       - name: Sync sweepstakes into deals board
         run: python3 scripts/sync_board_sweeps.py
 
-      - name: Commit list and board changes if any
+      # Open a PR instead of pushing to main, so the change goes
+      # through the same review and checks as any other PR. No
+      # Deploy Pages dispatch here: that happens after the PR
+      # merges, via the auto-merge workflow's polling (a merge made
+      # with GITHUB_TOKEN does not trigger the push workflow).
+      - name: Open pull request with list and board changes if any
         env:
+          GH_TOKEN: ${{ github.token }}
           TZ: America/New_York
         run: |
           git config user.name "github-actions[bot]"
@@ -43,37 +51,26 @@ jobs:
             echo "No changes."
             exit 0
           fi
+          branch="maintain-$(date +%F)"
+          git checkout -B "$branch"
           git commit -m "$msg"
-          # Another push may land first; rebase on it, rebuild from the new
-          # list, and retry.
-          for attempt in 1 2 3; do
-            if git push; then
-              exit 0
-            fi
-            sleep 5
-            git pull --rebase
-            python3 scripts/maintain_list.py maintain
-            python3 scripts/sync_board_sweeps.py
-            git add free-sweepstakes-list.md board/items*.json
-            if ! git diff --cached --quiet; then
-              if [ "$(git log -1 --format=%s)" = "$msg" ]; then
-                git commit --amend --no-edit
-              else
-                git commit -m "$msg"
-              fi
-            fi
-          done
-          echo "Push failed after 3 attempts."
-          exit 1
-
-      - name: Deploy Pages
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          # Pushes made with GITHUB_TOKEN do not trigger other workflows.
-          # Always dispatch on a successful run, including no-change reruns
-          # that may need to replace a failed earlier dispatch.
-          gh workflow run "Deploy Pages" --ref "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY"
+          # The dated branch is owned by this workflow; force-push so
+          # a same-day re-run replaces its earlier PR contents
+          # instead of failing on a non-fast-forward.
+          git push --force origin "$branch"
+          pr_url="$(gh pr list --head "$branch" --base main --state open --json url --jq '.[0].url // empty')"
+          if [ -z "$pr_url" ]; then
+            pr_url="$(gh pr create --base main --head "$branch" --title "$msg" --body "Automated overnight maintenance: pruned expired sweepstakes rows, sorted by end date, and synced the deals board. Opened by the maintain-list workflow instead of pushing directly to main.")"
+          fi
+          echo "Pull request: $pr_url"
+          gh pr comment "$pr_url" --body "@coderabbitai review"
+          # A PR opened with GITHUB_TOKEN does not trigger
+          # pull_request workflows, so dispatch the required
+          # validate check on the PR branch and the auto-merge
+          # workflow (which enables auto-merge and dispatches
+          # Deploy Pages once the PR has merged) explicitly.
+          gh workflow run validate.yml --ref "$branch"
+          gh workflow run auto-merge.yml --ref main -f pr_url="$pr_url"
 
       - name: Check promotion and rules links
         run: python3 scripts/maintain_list.py check-links
@@ -86,7 +83,7 @@ jobs:
             title="Dead links in free-sweepstakes-list.md"
             existing=$(gh issue list --state open --search "$title in:title" --json number --jq length)
             if [ "$existing" = "0" ]; then
-              { echo "These links returned 404/410 or were unreachable in the scheduled check. Verify by hand before removing — some sites block datacenter IPs."
+              { echo "These links returned 404/410 or were unreachable in the scheduled check. Verify by hand before removing – some sites block datacenter IPs."
                 echo
                 cat dead-links.txt
               } > issue-body.md
