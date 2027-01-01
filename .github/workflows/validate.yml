@@ -3,6 +3,10 @@ on:
   pull_request:
   push:
     branches: [main]
+  # PRs opened with GITHUB_TOKEN (the overnight maintain-list PRs)
+  # do not trigger pull_request workflows, so maintain-list
+  # dispatches this required check on the PR branch explicitly.
+  workflow_dispatch:
 jobs:
   validate:
     runs-on: ubuntu-latest
@@ -10,15 +14,3 @@ jobs:
       - uses: actions/checkout@v7
       - name: Validate repo structure
         run: python3 scripts/validate_repo.py
-
-
-
-
-
-
-
-
-
-
-
-

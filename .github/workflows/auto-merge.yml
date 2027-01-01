@@ -2,25 +2,70 @@ name: Auto-merge maintainer PRs
 on:
   pull_request:
     types: [opened, reopened, ready_for_review]
+  # PRs opened with GITHUB_TOKEN (the overnight maintain-list PRs)
+  # do not trigger pull_request workflows, so maintain-list
+  # dispatches this workflow with the PR URL instead.
+  workflow_dispatch:
+    inputs:
+      pr_url:
+        description: "URL of the pull request to auto-merge"
+        required: true
+        type: string
 permissions:
   contents: write
   pull-requests: write
   actions: write
 jobs:
   enable-auto-merge:
-    if: github.event.pull_request.user.login == 'ynorvo' && !github.event.pull_request.draft
+    # Only the maintainer's PRs, plus maintain-* PRs opened by
+    # github-actions[bot]. Strangers' PRs stay manual. For a
+    # dispatched run there is no pull_request payload, so the
+    # author/head check happens in the first step instead.
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (!github.event.pull_request.draft &&
+       (github.event.pull_request.user.login == 'ynorvo' ||
+        (github.event.pull_request.user.login == 'github-actions[bot]' &&
+         startsWith(github.event.pull_request.head.ref, 'maintain-'))))
     runs-on: ubuntu-latest
     steps:
+      - name: Verify dispatched PR is eligible for auto-merge
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_URL: ${{ inputs.pr_url }}
+        run: |
+          author="$(gh pr view "$PR_URL" --json author --jq '.author.login')"
+          head_ref="$(gh pr view "$PR_URL" --json headRefName --jq '.headRefName')"
+          is_draft="$(gh pr view "$PR_URL" --json isDraft --jq '.isDraft')"
+          echo "PR author: $author, head branch: $head_ref, draft: $is_draft"
+          if [ "$is_draft" = "true" ]; then
+            echo "::error::Draft PRs are not auto-merged."
+            exit 1
+          fi
+          if [ "$author" = "ynorvo" ]; then
+            exit 0
+          fi
+          # gh reports the Actions bot as github-actions[bot] or
+          # app/github-actions depending on the API surface. Compare
+          # exact strings: a case pattern would treat [bot] as a
+          # character class.
+          if [ "$author" = "github-actions[bot]" ] || [ "$author" = "app/github-actions" ] || [ "$author" = "github-actions" ]; then
+            case "$head_ref" in
+              maintain-*) exit 0 ;;
+            esac
+          fi
+          echo "::error::PR is not eligible for auto-merge (author=$author, head=$head_ref)."
+          exit 1
       - name: Enable auto-merge (squash)
         env:
           GH_TOKEN: ${{ github.token }}
-          PR_URL: ${{ github.event.pull_request.html_url }}
+          PR_URL: ${{ github.event.pull_request.html_url || inputs.pr_url }}
         run: gh pr merge --auto --squash "$PR_URL"
-
       - name: Deploy Pages after merge
         env:
           GH_TOKEN: ${{ github.token }}
-          PR_URL: ${{ github.event.pull_request.html_url }}
+          PR_URL: ${{ github.event.pull_request.html_url || inputs.pr_url }}
         run: |
           # A merge made by auto-merge uses GITHUB_TOKEN, so its push event does
           # not start new workflow runs. Wait for the merge, then dispatch the
@@ -41,4 +86,4 @@ jobs:
             fi
             sleep 30
           done
-          echo "PR not merged within 5.5 hours (job limit 6 hours); deploy manually if needed."
+          echo "PR not merged within 5.5 hours (job limit 6 hours); the next maintain-list run will dispatch Deploy Pages."
