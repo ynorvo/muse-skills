@@ -25,7 +25,9 @@ jobs:
           # A merge made by auto-merge uses GITHUB_TOKEN, so its push event does
           # not start new workflow runs. Wait for the merge, then dispatch the
           # Deploy Pages workflow (workflow_dispatch is allowed with GITHUB_TOKEN).
-          for i in $(seq 1 120); do
+          # Wait up to 330 minutes (5.5 hours). The job limit is 6 hours, which
+          # leaves time to dispatch the deploy before GitHub stops the job.
+          for i in $(seq 1 660); do
             # A failed poll must not stop the loop (bash -e). Retry on the
             # next cycle; an empty state falls through to sleep.
             state="$(gh pr view "$PR_URL" --json state --jq .state || true)"
@@ -39,4 +41,4 @@ jobs:
             fi
             sleep 30
           done
-          echo "PR not merged within 60 minutes; deploy manually if needed."
+          echo "PR not merged within 5.5 hours (job limit 6 hours); deploy manually if needed."
