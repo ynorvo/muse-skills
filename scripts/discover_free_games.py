@@ -20,9 +20,9 @@ With --write, merges rows into free-games.md: existing rows are kept
 or before now ET) are dropped, new rows are added, matching rows get fresh
 details, and rows are deduped by (title, platform) and sorted by Ends.
 
-Deletion rules for automated platforms:
-  - Epic rows: dropped when Epic is checked successfully and the offer is no
-    longer in its active free list.
+Deletion rules:
+  - Epic rows are never dropped just because they are absent from a discovery
+    run; manual Epic rows survive. They are removed by their Ends deadline.
   - Steam rows: an existing row with an app id is re-checked via appdetails;
     it is dropped when it is no longer 100% off. Steam offers that ended and
     left search results are therefore removed. A failed lookup keeps the row.
@@ -37,7 +37,7 @@ import sys
 import tempfile
 import urllib.error
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -78,7 +78,7 @@ LINK_CELL_RE = re.compile(r"^\[((?:\\.|[^\]])+)\]\((https?://[^)]+)\)$")
 STEAM_APP_RE = re.compile(r"/app/(\d+)(?:[/?#]|$)")
 STEAM_IMAGE_APP_RE = re.compile(r"/apps/(\d+)/")
 STEAM_FREE_WEEKEND_JSON_RE = re.compile(
-    r'(?:&quot;|\")free_weekend(?:&quot;|\")\s*:\s*(?!null)')
+    r'(?:&quot;|\")free_weekend(?:&quot;|\")\s*:\s*(?!\s*null\b)')
 STEAM_FREE_WEEKEND_AREA_RE = re.compile(
     r"\bfree\s+weekend\b|play for free (?:until|for)|"
     r"free to play (?:until|for)",
@@ -116,7 +116,10 @@ def parse_ends(value):
     if not m:
         return None
     naive = datetime.strptime(m.group(1), "%Y-%m-%d %H:%M")
-    return naive.replace(tzinfo=ET)
+    # The table shows minutes only. Treat the stored deadline as the end of
+    # that minute, and use fold=1 so an ambiguous fall-back ET time is the
+    # later occurrence: never prune an offer early.
+    return naive.replace(tzinfo=ET, fold=1) + timedelta(seconds=59)
 
 
 def title_key(title):
@@ -129,11 +132,14 @@ def row_key(g):
 
 
 def escape_cell(text):
-    return re.sub(r"\s+", " ", str(text)).replace("|", "\\|")
+    text = re.sub(r"\s+", " ", str(text))
+    text = text.replace("\\", "\\\\")
+    return text.replace("|", "\\|")
 
 
 def escape_link_text(text):
     text = re.sub(r"\s+", " ", str(text))
+    text = text.replace("\\", "\\\\")
     for ch in ("|", "[", "]"):
         text = text.replace(ch, "\\" + ch)
     return text
@@ -148,7 +154,8 @@ def escape_url(url):
 def unescape_cell(text):
     return (text.replace("\\|", "|")
                 .replace("\\[", "[")
-                .replace("\\]", "]"))
+                .replace("\\]", "]")
+                .replace("\\\\", "\\"))
 
 
 def epic_page_slug(e):
@@ -440,11 +447,6 @@ def merge_write(path, discovered, succeeded):
             print(f"drop expired: {g['title']}", file=sys.stderr)
             continue
         if g["platform"] == STEAM_PLATFORM and not verify_existing_steam(g):
-            continue
-        if (g["platform"] == EPIC_PLATFORM
-                and EPIC_PLATFORM in succeeded and key not in discovered_by_key):
-            print(f"drop Epic offer not in current free list: {g['title']}",
-                  file=sys.stderr)
             continue
         seen.add(key)
         kept.append(g)
