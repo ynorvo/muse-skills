@@ -14,6 +14,7 @@
 | --- | --- | --- |
 | [Free Sweepstakes List](free-sweepstakes-list.md) | Free-to-enter US sweepstakes & instant wins, sorted "Muse can enter" vs "manual only", with age limits | Tue/Thu/Sat |
 | [Freebies](freebies.md) · [Money Makers](money-makers.md) | Retail freebies (net $0) and deals where coupons + rebates exceed what you pay (tax excluded) | Tue/Thu/Sat |
+| [Free Games](free-games.md) | Free-to-claim, free-to-keep games: Epic weekly, GOG giveaways, Steam free-to-keep, with deadlines and regular prices | As found |
 | [Deals](deals.md) | Short-lived hot deals: price glitches & stacking promos with method, deadline, and math. Now: Costco.com buy-5-save-$60 via Safari (ends 2027-02-14) | As found |
 | [Birthday Freebies](birthday-freebies.md) | 34 chains' free birthday food/drinks/gifts + signup lead times | 2026-12-30 |
 | [Student Discounts](student-discounts.md) | 52 free/discounted offers: AI tools, software, streaming, student banking | 2026-12-30 |

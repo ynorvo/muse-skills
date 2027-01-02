@@ -8,6 +8,8 @@ TigerKingLovesPython 的 Muse 技能（skills）合集。每个技能都是自�
 
 **[Freebies 零售免费品](freebies.md)** 和 **[Money Makers 倒赚钱](money-makers.md)**——当前零售免费品（净 $0）和倒赚钱 deal（券+返现超过实付），从我的羊毛党看板精选，每周二、周四、周六更新。金额为税前口径，可能还要付销售税。
 
+**[Free Games 免费游戏](free-games.md)**——$0 领取、永久保留的游戏：Epic 每周免费、GOG 赠送、Steam 免费保留，附领取截止时间和原价。
+
 **[Deals 热门短命 deal](deals.md)**——装不进上面两个表的限时 deal：价格 bug、优惠叠加，附方法、截止时间和算账。当前一条：Costco.com 保健品买 5 减 $60，Safari 网页结账触发（bug 价，YMMV，促销 2027-02-14 结束）。
 
 **[Birthday Freebies 生日免费品](birthday-freebies.md)**——美国主要连锁的生日免费吃喝和礼品，按官方会员页核实，附注册提前量（多数要生日前先注册）。

@@ -14,6 +14,7 @@
 | --- | --- | --- |
 | [Free Sweepstakes List](free-sweepstakes-list.md) | Concours et instant wins gratuits aux États-Unis, classés en « Muse peut participer pour toi » et « manuel uniquement », avec âge minimum | Mar/Jeu/Sam |
 | [Freebies](freebies.md) · [Money Makers](money-makers.md) | Produits gratuits en magasin (net $0) et offres où coupons + remises dépassent ce que tu paies (hors taxes) | Mar/Jeu/Sam |
+| [Free Games](free-games.md) | Jeux gratuits à récupérer et à garder : Epic chaque semaine, dons GOG, free-to-keep Steam, avec dates limites et prix habituels | Quand trouvées |
 | [Deals](deals.md) | Offres chaudes de courte durée : erreurs de prix et promotions cumulables, avec méthode, date limite et calculs. En ce moment : Costco.com, 5 achetés = $60 économisés via Safari (fin le 2027-02-14) | Quand trouvées |
 | [Birthday Freebies](birthday-freebies.md) | Repas, boissons et cadeaux gratuits d'anniversaire dans 34 chaînes + délais d'inscription | 2026-12-30 |
 | [Student Discounts](student-discounts.md) | 52 offres gratuites ou réduites : outils d'IA, logiciels, streaming, banque étudiante | 2026-12-30 |
