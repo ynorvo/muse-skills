@@ -4,6 +4,8 @@
 
 **Sorteos gratis, regalos de cumpleaños, portales de cashback, bonos bancarios y skills de Muse para cazadores de ofertas en EE. UU.** — mantenido por TigerKingLovesPython, con listas verificadas en páginas oficiales y actualizadas cada **martes, jueves y sábado**.
 
+🔎 **[Tablero de ofertas](https://ynorvo.github.io/muse-skills/board/)** — busca y filtra todas las listas por etiqueta (inglés, chino y español).
+
 ⭐ Dale una estrella a este repo si te ahorra dinero · 👁 **Síguelo (Watch)** para recibir aviso cuando cambien las listas
 
 > **Nuevo esta semana (2026-12-30):** [Birthday Freebies](birthday-freebies.md) (34 cadenas) · [Student Discounts](student-discounts.md) (52 ofertas) · [Cashback Portals](cashback-portals.md) (32 portales, con bonos por referido) · [Year-End Benefits Checklist](year-end-benefits-checklist.md) · skill [free-trial-tracker](free-trial-tracker/) · columna de edad mínima en la lista de sorteos
