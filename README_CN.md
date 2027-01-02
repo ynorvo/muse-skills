@@ -4,6 +4,8 @@
 
 TigerKingLovesPython 的 Muse 技能（skills）合集。每个技能都是自包含的文件夹，拿走就能用，不用等任何目录站收录。
 
+🔎 **[羊毛党看板](https://ynorvo.github.io/muse-skills/board/)**——按标签搜索和筛选全部清单（英文、中文、西班牙文）。
+
 **[免费抽奖清单](free-sweepstakes-list.md)**——当前可参加的美国免费抽奖活动，分「Muse 能替你自动报」和「只能手动」两类，每周二、周四、周六更新。Watch 本仓库，清单更新时第一时间收到通知。
 
 **[Freebies 零售免费品](freebies.md)** 和 **[Money Makers 倒赚钱](money-makers.md)**——当前零售免费品（净 $0）和倒赚钱 deal（券+返现超过实付），从我的羊毛党看板精选，每周二、周四、周六更新。金额为税前口径，可能还要付销售税。

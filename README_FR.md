@@ -4,6 +4,8 @@
 
 **Concours gratuits, cadeaux d'anniversaire, portails de cashback, bonus bancaires et skills Muse pour les chasseurs de bons plans aux États-Unis** — maintenu par TigerKingLovesPython, avec des listes vérifiées sur les pages officielles et mises à jour chaque **mardi, jeudi et samedi**.
 
+🔎 **[Tableau des offres](https://ynorvo.github.io/muse-skills/board/)** — recherche et filtre toutes les listes par étiquette (anglais, chinois et espagnol).
+
 ⭐ Mets une étoile à ce dépôt si il te fait économiser de l'argent · 👁 **Suis-le (Watch)** pour être averti quand les listes changent
 
 > **Nouveau cette semaine (2026-12-30) :** [Birthday Freebies](birthday-freebies.md) (34 chaînes) · [Student Discounts](student-discounts.md) (52 offres) · [Cashback Portals](cashback-portals.md) (32 portails, avec bonus de parrainage) · [Year-End Benefits Checklist](year-end-benefits-checklist.md) · skill [free-trial-tracker](free-trial-tracker/) · colonne d'âge minimum ajoutée à la liste des concours
