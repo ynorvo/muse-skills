@@ -5,9 +5,10 @@ Sources (all public, no API key / login):
   - Epic Games Store freeGamesPromotions (store-site-backend-static)
   - Steam store search (specials + maxprice=free, all pages) verified per-app
     via appdetails (discount_percent == 100, final == 0, type == "game" only —
-    no DLC; owner decision), then checked on the store page for a Free Weekend
-    (a temporary license, not free-to-keep). Steam exposes no promo end date,
-    so Ends stays "—" for Steam rows: never inferred.
+    no DLC; owner decision), then checked on the store page purchase area for
+    an active Free Weekend (a temporary license, not free-to-keep; the page's
+    embedded `free_weekend: null` key alone is ignored). Steam exposes no promo
+    end date, so Ends stays "—" for Steam rows: never inferred.
   - GOG is not an automated source: its giveaway endpoint returns 404 even
     while a giveaway is active. GOG rows stay manual; existing rows are kept
     and pruned by their Ends deadline.
@@ -71,12 +72,18 @@ CLAIM = {
 
 ENDS_RE = re.compile(r"^(\d{4}-\d{2}-\d{2} \d{2}:\d{2}) ET$")
 ROW_RE = re.compile(
-    r"^\| (.+?) \| (.+?) \| (.+?) \| (.+?) \| (.+?) \|$")
+    r"^\| (.+?) \| (.+?) \| (.+?) \| (.+?) \| (.*?) \|$")
+SEPARATOR_RE = re.compile(r"^\|[\s:|-]+\|$")
 LINK_CELL_RE = re.compile(r"^\[((?:\\.|[^\]])+)\]\((https?://[^)]+)\)$")
-STEAM_APP_RE = re.compile(r"/apps/(\d+)/")
-STEAM_FREE_WEEKEND_RE = re.compile(
-    r"free[\s_-]*weekend|play for free (?:until|for)|free to play this weekend",
+STEAM_APP_RE = re.compile(r"/app/(\d+)(?:[/?#]|$)")
+STEAM_IMAGE_APP_RE = re.compile(r"/apps/(\d+)/")
+STEAM_FREE_WEEKEND_JSON_RE = re.compile(
+    r'(?:&quot;|\")free_weekend(?:&quot;|\")\s*:\s*(?!null)')
+STEAM_FREE_WEEKEND_AREA_RE = re.compile(
+    r"\bfree\s+weekend\b|play for free (?:until|for)|"
+    r"free to play (?:until|for)",
     re.IGNORECASE)
+STEAM_PURCHASE_AREA_RE = re.compile(r'id="game_area_purchase"')
 
 _steam_cache = {}
 
@@ -112,6 +119,15 @@ def parse_ends(value):
     return naive.replace(tzinfo=ET)
 
 
+def title_key(title):
+    """Identity key: collapse whitespace the same way rendering does."""
+    return re.sub(r"\s+", " ", title).strip().lower()
+
+
+def row_key(g):
+    return (title_key(g["title"]), g["platform"].strip())
+
+
 def escape_cell(text):
     return re.sub(r"\s+", " ", str(text)).replace("|", "\\|")
 
@@ -133,6 +149,17 @@ def unescape_cell(text):
     return (text.replace("\\|", "|")
                 .replace("\\[", "[")
                 .replace("\\]", "]"))
+
+
+def epic_page_slug(e):
+    """Public store page slug; never use the internal urlSlug."""
+    for m in e.get("offerMappings") or []:
+        if isinstance(m, dict) and m.get("pageSlug"):
+            return m["pageSlug"]
+    for m in (e.get("catalogNs") or {}).get("mappings") or []:
+        if isinstance(m, dict) and m.get("pageSlug"):
+            return m["pageSlug"]
+    return e.get("productSlug") or None
 
 
 def epic_games():
@@ -159,7 +186,7 @@ def epic_games():
                     offer["endDate"].replace("Z", "+00:00"))
                 if not (start <= now < end):
                     continue
-                slug = e.get("productSlug") or e.get("urlSlug")
+                slug = epic_page_slug(e)
                 price = e["price"]["totalPrice"]
                 regular = price.get("fmtPrice", {}).get("originalPrice")
                 # Mystery-game offers report originalPrice 0; do not invent.
@@ -188,7 +215,7 @@ def steam_search_appids():
         items = data.get("items") or []
         new = 0
         for item in items:
-            m = re.search(r"/apps/(\d+)/", item.get("logo", ""))
+            m = STEAM_IMAGE_APP_RE.search(item.get("logo", ""))
             if not m:
                 continue
             appid = m.group(1)
@@ -201,6 +228,18 @@ def steam_search_appids():
             break
         start += STEAM_PAGE_SIZE
     return appids
+
+
+def steam_is_free_weekend(page):
+    """Detect an active Free Weekend, ignoring the `free_weekend: null` key
+    and other embedded data on ordinary store pages."""
+    if STEAM_FREE_WEEKEND_JSON_RE.search(page):
+        return True
+    m = STEAM_PURCHASE_AREA_RE.search(page)
+    if not m:
+        return False
+    area = page[m.start():m.start() + 40000]
+    return bool(STEAM_FREE_WEEKEND_AREA_RE.search(area))
 
 
 def steam_offer(appid):
@@ -238,7 +277,7 @@ def steam_offer(appid):
             except Exception as exc:
                 result = (None, f"store page failed: {exc}")
             else:
-                if STEAM_FREE_WEEKEND_RE.search(page):
+                if steam_is_free_weekend(page):
                     # A Free Weekend grants a temporary license only.
                     result = (False, "free weekend")
                 else:
@@ -283,7 +322,7 @@ def discover():
         succeeded.add(platform)
         print(f"{name}: {len(found)} free-to-keep", file=sys.stderr)
         for g in found:
-            key = (g["title"].lower(), g["platform"])
+            key = row_key(g)
             if key not in seen:
                 seen.add(key)
                 games.append(g)
@@ -349,17 +388,49 @@ def verify_existing_steam(g):
     return True
 
 
+def validate_table(text):
+    """Refuse to rewrite the file when any table row cannot be parsed."""
+    in_table, found_header = False, False
+    for line in text.splitlines():
+        s = line.strip()
+        if s.startswith("| Game |"):
+            in_table, found_header = True, True
+            continue
+        if not in_table:
+            continue
+        if not s.startswith("|"):
+            in_table = False
+            continue
+        if SEPARATOR_RE.match(s):
+            continue
+        if not ROW_RE.match(s):
+            sys.exit(f"Unparsed table row (leaving file unchanged): {line}")
+    if not found_header:
+        sys.exit("No games table found (leaving file unchanged).")
+
+
 def merge_write(path, discovered, succeeded):
     path = Path(path)
     text = path.read_text(encoding="utf-8")
+    validate_table(text)
     now = datetime.now(ET)
     today = now.strftime("%Y-%m-%d")
-    discovered_by_key = {
-        (g["title"].lower(), g["platform"]): g for g in discovered}
+    discovered_by_key = {row_key(g): g for g in discovered}
 
     kept, seen = [], set()
     for g in parse_existing(text):
-        key = (g["title"].lower(), g["platform"])
+        key = row_key(g)
+        d = discovered_by_key.get(key)
+        if d is not None:
+            # Refresh discovered fields BEFORE expiry pruning, so an extended
+            # deadline keeps the row and its custom claim text.
+            changed = False
+            for field in ("ends", "regular", "url"):
+                if d.get(field) and g.get(field) != d[field]:
+                    g[field] = d[field]
+                    changed = True
+            if changed:
+                print(f"update: {g['title']}", file=sys.stderr)
         if key in seen:
             print(f"drop duplicate: {g['title']} ({g['platform']})",
                   file=sys.stderr)
@@ -378,25 +449,14 @@ def merge_write(path, discovered, succeeded):
         seen.add(key)
         kept.append(g)
 
-    kept_by_key = {(g["title"].lower(), g["platform"]): g for g in kept}
     for d in discovered:
-        key = (d["title"].lower(), d["platform"])
-        current = kept_by_key.get(key)
-        if current is not None:
-            # Refresh discovered fields; keep the claim text (which may hold
-            # manual qualifications such as "Windows PC only").
-            changed = False
-            for field in ("ends", "regular", "url"):
-                if d.get(field) and current.get(field) != d[field]:
-                    current[field] = d[field]
-                    changed = True
-            if changed:
-                print(f"update: {current['title']}", file=sys.stderr)
+        key = row_key(d)
+        if key in seen:
             continue
         g = dict(d)
         g["claim"] = CLAIM.get(g["platform"], "")
         kept.append(g)
-        kept_by_key[key] = g
+        seen.add(key)
         print(f"add: {g['title']} ({g['platform']})", file=sys.stderr)
 
     kept.sort(key=lambda g: (ends_key(g), g["title"].lower()))
