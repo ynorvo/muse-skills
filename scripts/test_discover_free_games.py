@@ -49,6 +49,7 @@ class MarkdownTest(unittest.TestCase):
                 rows = dfg.parse_existing(header + line + "\n")
                 self.assertEqual(len(rows), 1)
                 self.assertEqual(rows[0]["title"], title)
+                self.assertEqual(rows[0]["url"], "https://example.com/a")
 
 
 class DeadlineTest(unittest.TestCase):
@@ -71,8 +72,12 @@ class DeadlineTest(unittest.TestCase):
             path.write_text(text, encoding="utf-8")
             dfg.merge_write(path, [], {dfg.EPIC_PLATFORM})
             out = path.read_text(encoding="utf-8")
-        self.assertIn("Manual Epic Game", out)
-        self.assertIn("manual claim", out)
+        rows = dfg.parse_existing(out)
+        manual = [r for r in rows if r["title"] == "Manual Epic Game"]
+        self.assertEqual(len(manual), 1)
+        self.assertEqual(manual[0]["platform"], dfg.EPIC_PLATFORM)
+        self.assertEqual(manual[0]["ends"], future)
+        self.assertEqual(manual[0]["claim"], "manual claim")
 
 
 if __name__ == "__main__":
