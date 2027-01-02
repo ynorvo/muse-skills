@@ -14,6 +14,7 @@
 | --- | --- | --- |
 | [Free Sweepstakes List](free-sweepstakes-list.md) | Sorteos e instant wins gratuitos en EE. UU., clasificados en "Muse puede participar por ti" y "solo manual", con edad mínima | Mar/Jue/Sáb |
 | [Freebies](freebies.md) · [Money Makers](money-makers.md) | Productos gratis en tiendas (neto $0) y ofertas donde cupones + reembolsos superan lo que pagas (sin impuestos) | Mar/Jue/Sáb |
+| [Free Games](free-games.md) | Juegos gratis para reclamar y conservar: Epic semanal, sorteos de GOG, free-to-keep de Steam, con fechas límite y precios normales | Al encontrarlas |
 | [Deals](deals.md) | Ofertas calientes de corta duración: errores de precio y promociones combinables, con método, fecha límite y cuentas. Ahora: Costco.com compra 5 y ahorra $60 vía Safari (termina 2027-02-14) | Al encontrarlas |
 | [Birthday Freebies](birthday-freebies.md) | Comida, bebidas y regalos de cumpleaños gratis en 34 cadenas + plazos de registro | 2026-12-30 |
 | [Student Discounts](student-discounts.md) | 52 ofertas gratis o con descuento: herramientas de IA, software, streaming, banca para estudiantes | 2026-12-30 |
